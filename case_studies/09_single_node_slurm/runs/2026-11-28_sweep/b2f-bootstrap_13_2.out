@@ -1,0 +1,2 @@
+[2026-11-28T16:28:53.742] error: *** JOB 16 ON b2f-node CANCELLED AT 2026-11-28T16:28:53 DUE TO JOB REQUEUE ***
+seed 2: 200 resamples done -> /mnt/backup/slurm-userspace/runs/sweep2/seed_2.json

@@ -1,0 +1,2 @@
+{"done": 0, "event": "start", "slurm_array_job_id": "13", "slurm_array_task_id": "6", "slurm_job_id": "20", "slurm_restart_count": null, "utc": "2026-11-28T22:24:39.595211+00:00"}
+{"done": 200, "event": "finish", "slurm_array_job_id": "13", "slurm_array_task_id": "6", "slurm_job_id": "20", "slurm_restart_count": null, "utc": "2026-11-28T22:38:48.778577+00:00"}

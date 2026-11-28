@@ -1,0 +1,383 @@
+{
+ "schema": "slurm-sweep-timing-1",
+ "scheduler": "single-node SLURM 25.11.9, user space",
+ "machine": "rtx-5090-workstation",
+ "driver": [
+  {
+   "utc": "2026-11-28T22:24:38.381Z",
+   "event": "submit",
+   "array_job": 13,
+   "tasks": "0-7"
+  },
+  {
+   "utc": "2026-11-28T22:28:53.738Z",
+   "event": "requeue_task2",
+   "checkpointed": 60
+  },
+  {
+   "utc": "2026-11-28T22:29:03.037Z",
+   "event": "kill9_task5",
+   "checkpointed": 60,
+   "pid": 746078
+  },
+  {
+   "utc": "2026-11-28T22:29:04.056Z",
+   "event": "resubmit_task5",
+   "array_job": 21
+  },
+  {
+   "utc": "2026-11-28T22:40:26.210Z",
+   "event": "all_finished"
+  }
+ ],
+ "attempts": [
+  {
+   "JobId": "16",
+   "JobState": "PENDING",
+   "SubmitTime": "2026-11-28T16:24:38",
+   "StartTime": "2026-11-28T16:24:38",
+   "EndTime": "2026-11-28T16:28:53",
+   "NodeList": "b2f-node",
+   "ProcCnt": "1",
+   "ExitCode": "0:0",
+   "ArrayJobId": "13",
+   "ArrayTaskId": "2",
+   "Name": "b2f-bootstrap",
+   "queue_wait_s": 0.0,
+   "run_s": 255.0
+  },
+  {
+   "JobId": "19",
+   "JobState": "FAILED",
+   "SubmitTime": "2026-11-28T16:24:38",
+   "StartTime": "2026-11-28T16:24:38",
+   "EndTime": "2026-11-28T16:29:03",
+   "NodeList": "b2f-node",
+   "ProcCnt": "1",
+   "ExitCode": "0:9",
+   "ArrayJobId": "13",
+   "ArrayTaskId": "5",
+   "Name": "b2f-bootstrap",
+   "queue_wait_s": 0.0,
+   "run_s": 265.0
+  },
+  {
+   "JobId": "13",
+   "JobState": "COMPLETED",
+   "SubmitTime": "2026-11-28T16:24:38",
+   "StartTime": "2026-11-28T16:24:38",
+   "EndTime": "2026-11-28T16:38:42",
+   "NodeList": "b2f-node",
+   "ProcCnt": "1",
+   "ExitCode": "0:0",
+   "ArrayJobId": "13",
+   "ArrayTaskId": "7",
+   "Name": "b2f-bootstrap",
+   "queue_wait_s": 0.0,
+   "run_s": 844.0
+  },
+  {
+   "JobId": "17",
+   "JobState": "COMPLETED",
+   "SubmitTime": "2026-11-28T16:24:38",
+   "StartTime": "2026-11-28T16:24:38",
+   "EndTime": "2026-11-28T16:38:45",
+   "NodeList": "b2f-node",
+   "ProcCnt": "1",
+   "ExitCode": "0:0",
+   "ArrayJobId": "13",
+   "ArrayTaskId": "3",
+   "Name": "b2f-bootstrap",
+   "queue_wait_s": 0.0,
+   "run_s": 847.0
+  },
+  {
+   "JobId": "18",
+   "JobState": "COMPLETED",
+   "SubmitTime": "2026-11-28T16:24:38",
+   "StartTime": "2026-11-28T16:24:38",
+   "EndTime": "2026-11-28T16:38:45",
+   "NodeList": "b2f-node",
+   "ProcCnt": "1",
+   "ExitCode": "0:0",
+   "ArrayJobId": "13",
+   "ArrayTaskId": "4",
+   "Name": "b2f-bootstrap",
+   "queue_wait_s": 0.0,
+   "run_s": 847.0
+  },
+  {
+   "JobId": "14",
+   "JobState": "COMPLETED",
+   "SubmitTime": "2026-11-28T16:24:38",
+   "StartTime": "2026-11-28T16:24:38",
+   "EndTime": "2026-11-28T16:38:46",
+   "NodeList": "b2f-node",
+   "ProcCnt": "1",
+   "ExitCode": "0:0",
+   "ArrayJobId": "13",
+   "ArrayTaskId": "0",
+   "Name": "b2f-bootstrap",
+   "queue_wait_s": 0.0,
+   "run_s": 848.0
+  },
+  {
+   "JobId": "15",
+   "JobState": "COMPLETED",
+   "SubmitTime": "2026-11-28T16:24:38",
+   "StartTime": "2026-11-28T16:24:38",
+   "EndTime": "2026-11-28T16:38:47",
+   "NodeList": "b2f-node",
+   "ProcCnt": "1",
+   "ExitCode": "0:0",
+   "ArrayJobId": "13",
+   "ArrayTaskId": "1",
+   "Name": "b2f-bootstrap",
+   "queue_wait_s": 0.0,
+   "run_s": 849.0
+  },
+  {
+   "JobId": "20",
+   "JobState": "COMPLETED",
+   "SubmitTime": "2026-11-28T16:24:38",
+   "StartTime": "2026-11-28T16:24:38",
+   "EndTime": "2026-11-28T16:38:48",
+   "NodeList": "b2f-node",
+   "ProcCnt": "1",
+   "ExitCode": "0:0",
+   "ArrayJobId": "13",
+   "ArrayTaskId": "6",
+   "Name": "b2f-bootstrap",
+   "queue_wait_s": 0.0,
+   "run_s": 850.0
+  },
+  {
+   "JobId": "21",
+   "JobState": "COMPLETED",
+   "SubmitTime": "2026-11-28T16:29:04",
+   "StartTime": "2026-11-28T16:29:06",
+   "EndTime": "2026-11-28T16:38:58",
+   "NodeList": "b2f-node",
+   "ProcCnt": "1",
+   "ExitCode": "0:0",
+   "ArrayJobId": "21",
+   "ArrayTaskId": "5",
+   "Name": "b2f-bootstrap",
+   "queue_wait_s": 2.0,
+   "run_s": 592.0
+  },
+  {
+   "JobId": "16",
+   "JobState": "COMPLETED",
+   "SubmitTime": "2026-11-28T16:28:53",
+   "StartTime": "2026-11-28T16:31:22",
+   "EndTime": "2026-11-28T16:40:25",
+   "NodeList": "b2f-node",
+   "ProcCnt": "1",
+   "ExitCode": "0:0",
+   "ArrayJobId": "13",
+   "ArrayTaskId": "2",
+   "Name": "b2f-bootstrap",
+   "queue_wait_s": 149.0,
+   "run_s": 543.0
+  }
+ ],
+ "kill_tests": [
+  {
+   "test": "requeue_task2",
+   "seed": 2,
+   "issued_utc": "2026-11-28T22:28:53.738Z",
+   "checkpointed_at_kill": 60,
+   "resumed_from": 60,
+   "resumed_utc": "2026-11-28T22:31:22.597515+00:00",
+   "kill_to_resumed_start_s": 148.859515
+  },
+  {
+   "test": "kill9_task5",
+   "seed": 5,
+   "issued_utc": "2026-11-28T22:29:03.037Z",
+   "checkpointed_at_kill": 60,
+   "resumed_from": 60,
+   "resumed_utc": "2026-11-28T22:29:06.601800+00:00",
+   "kill_to_resumed_start_s": 3.5648
+  }
+ ],
+ "seeds": {
+  "0": {
+   "resamples": 200,
+   "identical_to_uninterrupted_reference": true,
+   "events": [
+    {
+     "event": "start",
+     "utc": "2026-11-28T22:24:39.628853+00:00",
+     "done": 0,
+     "slurm_job_id": "14",
+     "slurm_restart_count": null
+    },
+    {
+     "event": "finish",
+     "utc": "2026-11-28T22:38:46.877611+00:00",
+     "done": 200,
+     "slurm_job_id": "14",
+     "slurm_restart_count": null
+    }
+   ]
+  },
+  "1": {
+   "resamples": 200,
+   "identical_to_uninterrupted_reference": true,
+   "events": [
+    {
+     "event": "start",
+     "utc": "2026-11-28T22:24:39.650360+00:00",
+     "done": 0,
+     "slurm_job_id": "15",
+     "slurm_restart_count": null
+    },
+    {
+     "event": "finish",
+     "utc": "2026-11-28T22:38:47.565389+00:00",
+     "done": 200,
+     "slurm_job_id": "15",
+     "slurm_restart_count": null
+    }
+   ]
+  },
+  "2": {
+   "resamples": 200,
+   "identical_to_uninterrupted_reference": true,
+   "events": [
+    {
+     "event": "start",
+     "utc": "2026-11-28T22:24:39.610080+00:00",
+     "done": 0,
+     "slurm_job_id": "16",
+     "slurm_restart_count": null
+    },
+    {
+     "event": "resume",
+     "utc": "2026-11-28T22:31:22.597515+00:00",
+     "done": 60,
+     "slurm_job_id": "16",
+     "slurm_restart_count": "1"
+    },
+    {
+     "event": "finish",
+     "utc": "2026-11-28T22:40:25.255438+00:00",
+     "done": 200,
+     "slurm_job_id": "16",
+     "slurm_restart_count": "1"
+    }
+   ]
+  },
+  "3": {
+   "resamples": 200,
+   "identical_to_uninterrupted_reference": true,
+   "events": [
+    {
+     "event": "start",
+     "utc": "2026-11-28T22:24:39.649114+00:00",
+     "done": 0,
+     "slurm_job_id": "17",
+     "slurm_restart_count": null
+    },
+    {
+     "event": "finish",
+     "utc": "2026-11-28T22:38:45.197921+00:00",
+     "done": 200,
+     "slurm_job_id": "17",
+     "slurm_restart_count": null
+    }
+   ]
+  },
+  "4": {
+   "resamples": 200,
+   "identical_to_uninterrupted_reference": true,
+   "events": [
+    {
+     "event": "start",
+     "utc": "2026-11-28T22:24:39.609967+00:00",
+     "done": 0,
+     "slurm_job_id": "18",
+     "slurm_restart_count": null
+    },
+    {
+     "event": "finish",
+     "utc": "2026-11-28T22:38:45.420599+00:00",
+     "done": 200,
+     "slurm_job_id": "18",
+     "slurm_restart_count": null
+    }
+   ]
+  },
+  "5": {
+   "resamples": 200,
+   "identical_to_uninterrupted_reference": true,
+   "events": [
+    {
+     "event": "start",
+     "utc": "2026-11-28T22:24:39.629460+00:00",
+     "done": 0,
+     "slurm_job_id": "19",
+     "slurm_restart_count": null
+    },
+    {
+     "event": "resume",
+     "utc": "2026-11-28T22:29:06.601800+00:00",
+     "done": 60,
+     "slurm_job_id": "21",
+     "slurm_restart_count": null
+    },
+    {
+     "event": "finish",
+     "utc": "2026-11-28T22:38:58.181813+00:00",
+     "done": 200,
+     "slurm_job_id": "21",
+     "slurm_restart_count": null
+    }
+   ]
+  },
+  "6": {
+   "resamples": 200,
+   "identical_to_uninterrupted_reference": true,
+   "events": [
+    {
+     "event": "start",
+     "utc": "2026-11-28T22:24:39.595211+00:00",
+     "done": 0,
+     "slurm_job_id": "20",
+     "slurm_restart_count": null
+    },
+    {
+     "event": "finish",
+     "utc": "2026-11-28T22:38:48.778577+00:00",
+     "done": 200,
+     "slurm_job_id": "20",
+     "slurm_restart_count": null
+    }
+   ]
+  },
+  "7": {
+   "resamples": 200,
+   "identical_to_uninterrupted_reference": true,
+   "events": [
+    {
+     "event": "start",
+     "utc": "2026-11-28T22:24:39.596205+00:00",
+     "done": 0,
+     "slurm_job_id": "13",
+     "slurm_restart_count": null
+    },
+    {
+     "event": "finish",
+     "utc": "2026-11-28T22:38:42.288241+00:00",
+     "done": 200,
+     "slurm_job_id": "13",
+     "slurm_restart_count": null
+    }
+   ]
+  }
+ },
+ "all_identical": true,
+ "written_utc": "2026-11-28T22:40:32.135726+00:00"
+}
