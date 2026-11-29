@@ -1,0 +1,132 @@
+{
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7
+ ],
+ "resamples_total": 1600,
+ "inputs_sha256": {
+  "bench-5090_cuda_fp32/predictions.json": "f647bcf98b8f34a6a4684791e2efc88eab7e87d7a5970ee92c28a7380c519a2c",
+  "bench-5090_tensorrt_fp32/predictions.json": "39b3b5f93def66f84d8a57275fce07c52216f681ffe90f8b64d60f3ae57d23b9",
+  "bench-thor_tensorrt_fp16/predictions.json": "265a34b8afe5568771ff7547c53be9643accf92fd287dedd788614b466f223d8",
+  "bench-thor_tensorrt_fp32/predictions.json": "68b28051c0741e426e711a5a5a8c866d2d5c79f8474f0e05575f5d61fe0194e4",
+  "bench-thor_tensorrt_int8/predictions.json": "2ec200decd9d1c7107ac882df53f59f5b506af2d28d8536bbdbdb0d1003d9241",
+  "field-orin_tensorrt_fp16/predictions.json": "bb24990bbf2c4d0bb960de43060bf032c2386e4c7540ff1239d32cd7f084352c",
+  "field-orin_tensorrt_fp32/predictions.json": "f837774493f30ce52bb7d8967e3619d9229edc94a67805c56780dd9c9ece9d80",
+  "field-orin_tensorrt_int8/predictions.json": "bcc4ee72aecd232f1ed4cd56f1fddf5422c9e91eaef16deea14ba3d5baa304cb",
+  "truth.json": "6ec360f41b57ed65ce7f3422acc6f37023a7df74b9d0bdde27b4608f793f0b19"
+ },
+ "reference": "bench-5090_cuda_fp32",
+ "interval": "percentile 2.5 to 97.5 of pooled resamples",
+ "variants": {
+  "bench-5090_cuda_fp32": {
+   "ap_full_subset": 0.6521030679046607,
+   "ap_ci": [
+    0.6388575245809008,
+    0.6906072203395528
+   ],
+   "diff_to_reference_full": 0.0,
+   "diff_ci": [
+    0.0,
+    0.0
+   ],
+   "share_diff_below_zero": 0.0
+  },
+  "bench-5090_tensorrt_fp32": {
+   "ap_full_subset": 0.6521449687870278,
+   "ap_ci": [
+    0.6388540373331776,
+    0.6905606546756345
+   ],
+   "diff_to_reference_full": 4.190088236710743e-05,
+   "diff_ci": [
+    -0.00017584022535312716,
+    0.00036218106945639094
+   ],
+   "share_diff_below_zero": 0.325
+  },
+  "bench-thor_tensorrt_fp16": {
+   "ap_full_subset": 0.6530041534104398,
+   "ap_ci": [
+    0.6398166160639791,
+    0.691764758755759
+   ],
+   "diff_to_reference_full": 0.0009010855057791645,
+   "diff_ci": [
+    -0.00024799095340644897,
+    0.0032552959446994433
+   ],
+   "share_diff_below_zero": 0.166875
+  },
+  "bench-thor_tensorrt_fp32": {
+   "ap_full_subset": 0.6521784462591751,
+   "ap_ci": [
+    0.6387311760465642,
+    0.6908227232327077
+   ],
+   "diff_to_reference_full": 7.537835451443264e-05,
+   "diff_ci": [
+    -0.00014292547195304817,
+    0.00040673235937531134
+   ],
+   "share_diff_below_zero": 0.265625
+  },
+  "bench-thor_tensorrt_int8": {
+   "ap_full_subset": 0.6373856377860783,
+   "ap_ci": [
+    0.6231647721344196,
+    0.6759831645204989
+   ],
+   "diff_to_reference_full": -0.014717430118582397,
+   "diff_ci": [
+    -0.024972203570069854,
+    -0.006206521100511538
+   ],
+   "share_diff_below_zero": 0.999375
+  },
+  "field-orin_tensorrt_fp16": {
+   "ap_full_subset": 0.65320480096814,
+   "ap_ci": [
+    0.6401614843848553,
+    0.6922915086872906
+   ],
+   "diff_to_reference_full": 0.001101733063479382,
+   "diff_ci": [
+    -0.00013123889365090622,
+    0.0035264026024484506
+   ],
+   "share_diff_below_zero": 0.064375
+  },
+  "field-orin_tensorrt_fp32": {
+   "ap_full_subset": 0.6522100453585091,
+   "ap_ci": [
+    0.6388748840999171,
+    0.6906096834667342
+   ],
+   "diff_to_reference_full": 0.00010697745384846691,
+   "diff_ci": [
+    -0.00010205821663223924,
+    0.00042467923503100845
+   ],
+   "share_diff_below_zero": 0.163125
+  },
+  "field-orin_tensorrt_int8": {
+   "ap_full_subset": 0.6360790567467184,
+   "ap_ci": [
+    0.6225392671788619,
+    0.6760246253278029
+   ],
+   "diff_to_reference_full": -0.016024011157942275,
+   "diff_ci": [
+    -0.025196878347771727,
+    -0.0066480042819205805
+   ],
+   "share_diff_below_zero": 1.0
+  }
+ }
+}

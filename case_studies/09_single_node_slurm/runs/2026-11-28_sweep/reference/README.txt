@@ -1,0 +1,1 @@
+Reference seed files: SHA-256 of the uninterrupted run (plain processes, no scheduler) kept at /mnt/backup/slurm-userspace/runs/reference. They differ from the sweep files only in last_segment_seconds; the ap arrays are identical (timing.json, identical_to_uninterrupted_reference).
