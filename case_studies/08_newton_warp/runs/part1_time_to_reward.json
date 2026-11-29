@@ -1,0 +1,15 @@
+{
+  "rule": "80 percent of the highest per-iteration mean episode reward any of the three runs reaches",
+  "runs": {
+    "newton_mjwarp": {
+      "status": "not established"
+    },
+    "ovphysx": {
+      "status": "not established"
+    },
+    "isaacsim_physx": {
+      "status": "not established"
+    }
+  },
+  "status": "not established: not all three training runs finished"
+}

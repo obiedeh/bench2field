@@ -1,0 +1,71 @@
+{
+  "default_on": {
+    "case_study": "08_newton_warp",
+    "part": 3,
+    "machine": "jetson-agx-thor",
+    "device": "NVIDIA Thor",
+    "utc": "2026-11-29T04:04:22Z",
+    "versions": {
+      "newton": "1.6.1",
+      "warp": "1.17.0",
+      "python": "3.12.3"
+    },
+    "scene": "newton.examples.mpm.example_mpm_granular",
+    "example_args": [],
+    "grid_type": "sparse",
+    "substeps_per_step": 1,
+    "particle_count": 226981,
+    "graph_captured_by_example": false,
+    "graph_used": false,
+    "warmup_steps": 100,
+    "timed_steps": 1000,
+    "build_s": 12.374116669001523,
+    "timed_wall_s": 38.949766455974896,
+    "steps_per_s": 25.674094891693503,
+    "substeps_per_s": 25.674094891693503,
+    "warp_mempool_peak_bytes": 351208104,
+    "board_gpu_processes_before": [
+      "110977, VLLM::EngineCore, 30121 MiB"
+    ]
+  },
+  "fixed2_on": {
+    "status": "not established",
+    "board_gpu_processes_before": [
+      "110977, VLLM::EngineCore, 30121 MiB"
+    ]
+  },
+  "fixed2_off": {
+    "case_study": "08_newton_warp",
+    "part": 3,
+    "machine": "jetson-agx-thor",
+    "device": "NVIDIA Thor",
+    "utc": "2026-11-29T04:17:45Z",
+    "versions": {
+      "newton": "1.6.1",
+      "warp": "1.17.0",
+      "python": "3.12.3"
+    },
+    "scene": "newton.examples.mpm.example_mpm_granular",
+    "example_args": [
+      "--grid-type",
+      "fixed",
+      "--substeps",
+      "2"
+    ],
+    "grid_type": "fixed",
+    "substeps_per_step": 2,
+    "particle_count": 226981,
+    "graph_requested": "off",
+    "graph_used": false,
+    "warmup_steps": 100,
+    "timed_steps": 1000,
+    "build_s": 0.8958825709996745,
+    "timed_wall_s": 700.7947827489697,
+    "steps_per_s": 1.4269512625042016,
+    "substeps_per_s": 2.853902525008403,
+    "warp_mempool_peak_bytes": 262931376,
+    "board_gpu_processes_before": [
+      "110977, VLLM::EngineCore, 30121 MiB"
+    ]
+  }
+}

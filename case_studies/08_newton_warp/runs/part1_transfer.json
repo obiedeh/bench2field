@@ -1,0 +1,47 @@
+[
+  {
+    "trained_on": "newton_mjwarp",
+    "played_on": "newton_mjwarp",
+    "status": "not established"
+  },
+  {
+    "trained_on": "newton_mjwarp",
+    "played_on": "ovphysx",
+    "status": "not established"
+  },
+  {
+    "trained_on": "newton_mjwarp",
+    "played_on": "isaacsim_physx",
+    "status": "not established"
+  },
+  {
+    "trained_on": "ovphysx",
+    "played_on": "newton_mjwarp",
+    "status": "not established"
+  },
+  {
+    "trained_on": "ovphysx",
+    "played_on": "ovphysx",
+    "status": "not established"
+  },
+  {
+    "trained_on": "ovphysx",
+    "played_on": "isaacsim_physx",
+    "status": "not established"
+  },
+  {
+    "trained_on": "isaacsim_physx",
+    "played_on": "newton_mjwarp",
+    "status": "not established"
+  },
+  {
+    "trained_on": "isaacsim_physx",
+    "played_on": "ovphysx",
+    "status": "not established"
+  },
+  {
+    "trained_on": "isaacsim_physx",
+    "played_on": "isaacsim_physx",
+    "status": "not established"
+  }
+]
