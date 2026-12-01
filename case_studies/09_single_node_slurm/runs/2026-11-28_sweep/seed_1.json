@@ -1,0 +1,2032 @@
+{
+ "ap": [
+  {
+   "bench-5090_cuda_fp32": 0.6416323847128553,
+   "bench-5090_tensorrt_fp32": 0.6417423618207693,
+   "bench-thor_tensorrt_fp16": 0.6430884119744789,
+   "bench-thor_tensorrt_fp32": 0.6418070014148184,
+   "bench-thor_tensorrt_int8": 0.6272113452010054,
+   "field-orin_tensorrt_fp16": 0.6432227084764897,
+   "field-orin_tensorrt_fp32": 0.6417685825701793,
+   "field-orin_tensorrt_int8": 0.6302152708237323
+  },
+  {
+   "bench-5090_cuda_fp32": 0.663766763396605,
+   "bench-5090_tensorrt_fp32": 0.6637368009942864,
+   "bench-thor_tensorrt_fp16": 0.6638397668698552,
+   "bench-thor_tensorrt_fp32": 0.6637783894852991,
+   "bench-thor_tensorrt_int8": 0.6473295311264118,
+   "field-orin_tensorrt_fp16": 0.6639876993383433,
+   "field-orin_tensorrt_fp32": 0.6638713997366079,
+   "field-orin_tensorrt_int8": 0.6438388782768678
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6768205167861779,
+   "bench-5090_tensorrt_fp32": 0.6768197151321012,
+   "bench-thor_tensorrt_fp16": 0.677248083165661,
+   "bench-thor_tensorrt_fp32": 0.6770206445895742,
+   "bench-thor_tensorrt_int8": 0.6639382486707677,
+   "field-orin_tensorrt_fp16": 0.6774625583436931,
+   "field-orin_tensorrt_fp32": 0.6768030403499274,
+   "field-orin_tensorrt_int8": 0.6688033909736087
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6306349570940765,
+   "bench-5090_tensorrt_fp32": 0.630897430538146,
+   "bench-thor_tensorrt_fp16": 0.6326764764432415,
+   "bench-thor_tensorrt_fp32": 0.631065607570095,
+   "bench-thor_tensorrt_int8": 0.6216242092349098,
+   "field-orin_tensorrt_fp16": 0.6328168844362468,
+   "field-orin_tensorrt_fp32": 0.6309064464007805,
+   "field-orin_tensorrt_int8": 0.6233166808373688
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6578690643249131,
+   "bench-5090_tensorrt_fp32": 0.6579436433693268,
+   "bench-thor_tensorrt_fp16": 0.6590348717728223,
+   "bench-thor_tensorrt_fp32": 0.6579326113643046,
+   "bench-thor_tensorrt_int8": 0.6420391079149986,
+   "field-orin_tensorrt_fp16": 0.6592627698336799,
+   "field-orin_tensorrt_fp32": 0.658052605061104,
+   "field-orin_tensorrt_int8": 0.6464661344157562
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6610435263630733,
+   "bench-5090_tensorrt_fp32": 0.6613038163485995,
+   "bench-thor_tensorrt_fp16": 0.6611734181175577,
+   "bench-thor_tensorrt_fp32": 0.6612016089941475,
+   "bench-thor_tensorrt_int8": 0.6424014381619226,
+   "field-orin_tensorrt_fp16": 0.6615542961343143,
+   "field-orin_tensorrt_fp32": 0.6613014072468698,
+   "field-orin_tensorrt_int8": 0.641331354157091
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6569666309734499,
+   "bench-5090_tensorrt_fp32": 0.6571183681020502,
+   "bench-thor_tensorrt_fp16": 0.6571381079688292,
+   "bench-thor_tensorrt_fp32": 0.6572500953499224,
+   "bench-thor_tensorrt_int8": 0.6474693143940867,
+   "field-orin_tensorrt_fp16": 0.6570731496679479,
+   "field-orin_tensorrt_fp32": 0.6571719770843494,
+   "field-orin_tensorrt_int8": 0.6462566077440081
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6453614796972271,
+   "bench-5090_tensorrt_fp32": 0.6453149761740927,
+   "bench-thor_tensorrt_fp16": 0.6462998373560814,
+   "bench-thor_tensorrt_fp32": 0.6452923441844058,
+   "bench-thor_tensorrt_int8": 0.6346479041544065,
+   "field-orin_tensorrt_fp16": 0.6464740184370041,
+   "field-orin_tensorrt_fp32": 0.6453232487423711,
+   "field-orin_tensorrt_int8": 0.6332056990566189
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6646456227909514,
+   "bench-5090_tensorrt_fp32": 0.6647783908945976,
+   "bench-thor_tensorrt_fp16": 0.6650800641141177,
+   "bench-thor_tensorrt_fp32": 0.6646232081497921,
+   "bench-thor_tensorrt_int8": 0.6457574520266323,
+   "field-orin_tensorrt_fp16": 0.6652485894739221,
+   "field-orin_tensorrt_fp32": 0.6648113518690532,
+   "field-orin_tensorrt_int8": 0.6444829546720142
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6433628239248641,
+   "bench-5090_tensorrt_fp32": 0.643513987252796,
+   "bench-thor_tensorrt_fp16": 0.6440217972344986,
+   "bench-thor_tensorrt_fp32": 0.6433130481750399,
+   "bench-thor_tensorrt_int8": 0.626647667871077,
+   "field-orin_tensorrt_fp16": 0.644421779733558,
+   "field-orin_tensorrt_fp32": 0.6434353061831831,
+   "field-orin_tensorrt_int8": 0.6269842331147362
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6426364785482294,
+   "bench-5090_tensorrt_fp32": 0.6426266356373276,
+   "bench-thor_tensorrt_fp16": 0.6427953273512282,
+   "bench-thor_tensorrt_fp32": 0.6426545357547194,
+   "bench-thor_tensorrt_int8": 0.6217650983295662,
+   "field-orin_tensorrt_fp16": 0.6429980996149012,
+   "field-orin_tensorrt_fp32": 0.6427038996745413,
+   "field-orin_tensorrt_int8": 0.6172221682886623
+  },
+  {
+   "bench-5090_cuda_fp32": 0.652948674862361,
+   "bench-5090_tensorrt_fp32": 0.653019955711684,
+   "bench-thor_tensorrt_fp16": 0.6540546943501543,
+   "bench-thor_tensorrt_fp32": 0.6533761993807625,
+   "bench-thor_tensorrt_int8": 0.6395151892668297,
+   "field-orin_tensorrt_fp16": 0.6542928361266283,
+   "field-orin_tensorrt_fp32": 0.6530932387662364,
+   "field-orin_tensorrt_int8": 0.6405076349011699
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6812446333430937,
+   "bench-5090_tensorrt_fp32": 0.6811203865314481,
+   "bench-thor_tensorrt_fp16": 0.6809595728595995,
+   "bench-thor_tensorrt_fp32": 0.6810889728449765,
+   "bench-thor_tensorrt_int8": 0.6730921362200118,
+   "field-orin_tensorrt_fp16": 0.6812557669144118,
+   "field-orin_tensorrt_fp32": 0.6811509647327769,
+   "field-orin_tensorrt_int8": 0.6752816099140971
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6251982074885203,
+   "bench-5090_tensorrt_fp32": 0.625383685613186,
+   "bench-thor_tensorrt_fp16": 0.6269000856338206,
+   "bench-thor_tensorrt_fp32": 0.6253078864422923,
+   "bench-thor_tensorrt_int8": 0.6166490089371662,
+   "field-orin_tensorrt_fp16": 0.6268548727718868,
+   "field-orin_tensorrt_fp32": 0.6254131505121426,
+   "field-orin_tensorrt_int8": 0.6177640895292961
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6729974338958135,
+   "bench-5090_tensorrt_fp32": 0.6730225789297072,
+   "bench-thor_tensorrt_fp16": 0.6737128020871006,
+   "bench-thor_tensorrt_fp32": 0.6729308684743773,
+   "bench-thor_tensorrt_int8": 0.6638685510659618,
+   "field-orin_tensorrt_fp16": 0.6739784164574326,
+   "field-orin_tensorrt_fp32": 0.6731534776590518,
+   "field-orin_tensorrt_int8": 0.6631473552614713
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6829299786713429,
+   "bench-5090_tensorrt_fp32": 0.6830744247018524,
+   "bench-thor_tensorrt_fp16": 0.6829964195804322,
+   "bench-thor_tensorrt_fp32": 0.683011115027156,
+   "bench-thor_tensorrt_int8": 0.6730266458564413,
+   "field-orin_tensorrt_fp16": 0.6835363632686572,
+   "field-orin_tensorrt_fp32": 0.6831883741473881,
+   "field-orin_tensorrt_int8": 0.669096635611886
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6747626564717111,
+   "bench-5090_tensorrt_fp32": 0.6749179791001738,
+   "bench-thor_tensorrt_fp16": 0.6767899118216426,
+   "bench-thor_tensorrt_fp32": 0.6747965500181135,
+   "bench-thor_tensorrt_int8": 0.6657053265181566,
+   "field-orin_tensorrt_fp16": 0.6769327830980716,
+   "field-orin_tensorrt_fp32": 0.6749538465443322,
+   "field-orin_tensorrt_int8": 0.6675483713371811
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6453146797576308,
+   "bench-5090_tensorrt_fp32": 0.6451427013351455,
+   "bench-thor_tensorrt_fp16": 0.6451234283809947,
+   "bench-thor_tensorrt_fp32": 0.6452732393958892,
+   "bench-thor_tensorrt_int8": 0.6358747198043551,
+   "field-orin_tensorrt_fp16": 0.6456799764046862,
+   "field-orin_tensorrt_fp32": 0.6451480104173585,
+   "field-orin_tensorrt_int8": 0.6323848755891144
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6513832178901617,
+   "bench-5090_tensorrt_fp32": 0.6515205872572254,
+   "bench-thor_tensorrt_fp16": 0.6529807758131633,
+   "bench-thor_tensorrt_fp32": 0.6515569958140229,
+   "bench-thor_tensorrt_int8": 0.6409350190658631,
+   "field-orin_tensorrt_fp16": 0.6531600836627756,
+   "field-orin_tensorrt_fp32": 0.6515352800766475,
+   "field-orin_tensorrt_int8": 0.6401510469231975
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6605861580738577,
+   "bench-5090_tensorrt_fp32": 0.6607714887115661,
+   "bench-thor_tensorrt_fp16": 0.6603953322739923,
+   "bench-thor_tensorrt_fp32": 0.6604187459282784,
+   "bench-thor_tensorrt_int8": 0.6403369738717373,
+   "field-orin_tensorrt_fp16": 0.6605873489197893,
+   "field-orin_tensorrt_fp32": 0.6608435485663311,
+   "field-orin_tensorrt_int8": 0.6430160405391313
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6701669244551444,
+   "bench-5090_tensorrt_fp32": 0.6702238000753171,
+   "bench-thor_tensorrt_fp16": 0.6699279467097149,
+   "bench-thor_tensorrt_fp32": 0.6702013665756633,
+   "bench-thor_tensorrt_int8": 0.654261353299037,
+   "field-orin_tensorrt_fp16": 0.6699878680174468,
+   "field-orin_tensorrt_fp32": 0.670334320464645,
+   "field-orin_tensorrt_int8": 0.6588250303459467
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6659643544304917,
+   "bench-5090_tensorrt_fp32": 0.6661595562276169,
+   "bench-thor_tensorrt_fp16": 0.6658179295086907,
+   "bench-thor_tensorrt_fp32": 0.6661757693372925,
+   "bench-thor_tensorrt_int8": 0.6527353926900491,
+   "field-orin_tensorrt_fp16": 0.6660145222073871,
+   "field-orin_tensorrt_fp32": 0.6661464984266552,
+   "field-orin_tensorrt_int8": 0.6483026224993446
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6551675940555757,
+   "bench-5090_tensorrt_fp32": 0.6554405299936592,
+   "bench-thor_tensorrt_fp16": 0.6578055685422564,
+   "bench-thor_tensorrt_fp32": 0.6553129667058568,
+   "bench-thor_tensorrt_int8": 0.638865876434623,
+   "field-orin_tensorrt_fp16": 0.6576871644532548,
+   "field-orin_tensorrt_fp32": 0.6554969688911242,
+   "field-orin_tensorrt_int8": 0.6395645160372837
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6587807887347217,
+   "bench-5090_tensorrt_fp32": 0.6588709586919577,
+   "bench-thor_tensorrt_fp16": 0.6588315308257917,
+   "bench-thor_tensorrt_fp32": 0.6588481708817884,
+   "bench-thor_tensorrt_int8": 0.6477963488591676,
+   "field-orin_tensorrt_fp16": 0.6591085404354953,
+   "field-orin_tensorrt_fp32": 0.6588765686073436,
+   "field-orin_tensorrt_int8": 0.6386013955964135
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6590402922887206,
+   "bench-5090_tensorrt_fp32": 0.659078398610404,
+   "bench-thor_tensorrt_fp16": 0.6588875434134144,
+   "bench-thor_tensorrt_fp32": 0.6594348403403076,
+   "bench-thor_tensorrt_int8": 0.6467468907155555,
+   "field-orin_tensorrt_fp16": 0.6590184041589479,
+   "field-orin_tensorrt_fp32": 0.6590585525245859,
+   "field-orin_tensorrt_int8": 0.6477183212349322
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6670955074743741,
+   "bench-5090_tensorrt_fp32": 0.6672795607293569,
+   "bench-thor_tensorrt_fp16": 0.6691115079934019,
+   "bench-thor_tensorrt_fp32": 0.6672787170480896,
+   "bench-thor_tensorrt_int8": 0.6520531343044751,
+   "field-orin_tensorrt_fp16": 0.6693323679643485,
+   "field-orin_tensorrt_fp32": 0.6673267560977774,
+   "field-orin_tensorrt_int8": 0.6515685960578143
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6593154194025249,
+   "bench-5090_tensorrt_fp32": 0.6593600630365901,
+   "bench-thor_tensorrt_fp16": 0.6606376290232122,
+   "bench-thor_tensorrt_fp32": 0.6592767909528896,
+   "bench-thor_tensorrt_int8": 0.6492315337767325,
+   "field-orin_tensorrt_fp16": 0.6605956378219191,
+   "field-orin_tensorrt_fp32": 0.6593754135618176,
+   "field-orin_tensorrt_int8": 0.6494917322945595
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6641544199214523,
+   "bench-5090_tensorrt_fp32": 0.6642056771833356,
+   "bench-thor_tensorrt_fp16": 0.6642728830285752,
+   "bench-thor_tensorrt_fp32": 0.6643375404458043,
+   "bench-thor_tensorrt_int8": 0.647845263017754,
+   "field-orin_tensorrt_fp16": 0.6646107870518215,
+   "field-orin_tensorrt_fp32": 0.6643276721045993,
+   "field-orin_tensorrt_int8": 0.640881577844411
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6760963662235334,
+   "bench-5090_tensorrt_fp32": 0.6761205348572255,
+   "bench-thor_tensorrt_fp16": 0.6789425641559529,
+   "bench-thor_tensorrt_fp32": 0.6762684136004282,
+   "bench-thor_tensorrt_int8": 0.6563058840586082,
+   "field-orin_tensorrt_fp16": 0.6790047224854582,
+   "field-orin_tensorrt_fp32": 0.6761659223218843,
+   "field-orin_tensorrt_int8": 0.6624219647370905
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6624288585439907,
+   "bench-5090_tensorrt_fp32": 0.6628310004580273,
+   "bench-thor_tensorrt_fp16": 0.6647040476896346,
+   "bench-thor_tensorrt_fp32": 0.6624824730173109,
+   "bench-thor_tensorrt_int8": 0.6484998212758112,
+   "field-orin_tensorrt_fp16": 0.6648674420825602,
+   "field-orin_tensorrt_fp32": 0.6628836386766135,
+   "field-orin_tensorrt_int8": 0.6510917448478719
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6919500633450105,
+   "bench-5090_tensorrt_fp32": 0.6918373602888989,
+   "bench-thor_tensorrt_fp16": 0.6928485849735262,
+   "bench-thor_tensorrt_fp32": 0.6918959867793721,
+   "bench-thor_tensorrt_int8": 0.6783530794340153,
+   "field-orin_tensorrt_fp16": 0.6930686078337297,
+   "field-orin_tensorrt_fp32": 0.6918964519255731,
+   "field-orin_tensorrt_int8": 0.673746147813415
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6768248187960746,
+   "bench-5090_tensorrt_fp32": 0.6767189443015225,
+   "bench-thor_tensorrt_fp16": 0.6798898938464211,
+   "bench-thor_tensorrt_fp32": 0.6768032356201965,
+   "bench-thor_tensorrt_int8": 0.6601418174585211,
+   "field-orin_tensorrt_fp16": 0.6801094238722228,
+   "field-orin_tensorrt_fp32": 0.6768106846489342,
+   "field-orin_tensorrt_int8": 0.6623290478271268
+  },
+  {
+   "bench-5090_cuda_fp32": 0.647725148650516,
+   "bench-5090_tensorrt_fp32": 0.6477563867557316,
+   "bench-thor_tensorrt_fp16": 0.6493503607828345,
+   "bench-thor_tensorrt_fp32": 0.6478196022959518,
+   "bench-thor_tensorrt_int8": 0.6381778278242966,
+   "field-orin_tensorrt_fp16": 0.6495574674447655,
+   "field-orin_tensorrt_fp32": 0.6478488614706489,
+   "field-orin_tensorrt_int8": 0.6366951837734389
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6661721041407979,
+   "bench-5090_tensorrt_fp32": 0.6662929646424643,
+   "bench-thor_tensorrt_fp16": 0.6676235040108586,
+   "bench-thor_tensorrt_fp32": 0.6664243532280506,
+   "bench-thor_tensorrt_int8": 0.659873239159734,
+   "field-orin_tensorrt_fp16": 0.6679206749721963,
+   "field-orin_tensorrt_fp32": 0.6664247649548302,
+   "field-orin_tensorrt_int8": 0.6575920103594355
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6586203595607589,
+   "bench-5090_tensorrt_fp32": 0.6589352453976729,
+   "bench-thor_tensorrt_fp16": 0.6612113464737556,
+   "bench-thor_tensorrt_fp32": 0.6587846266449647,
+   "bench-thor_tensorrt_int8": 0.6446977656512423,
+   "field-orin_tensorrt_fp16": 0.6613088239555518,
+   "field-orin_tensorrt_fp32": 0.6590669822328505,
+   "field-orin_tensorrt_int8": 0.6457780023453613
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6640634390751143,
+   "bench-5090_tensorrt_fp32": 0.664061835596521,
+   "bench-thor_tensorrt_fp16": 0.6639142918570713,
+   "bench-thor_tensorrt_fp32": 0.6640238043743831,
+   "bench-thor_tensorrt_int8": 0.6374266341928425,
+   "field-orin_tensorrt_fp16": 0.6639779893388412,
+   "field-orin_tensorrt_fp32": 0.6640787947128115,
+   "field-orin_tensorrt_int8": 0.6402256810333239
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6733521297638994,
+   "bench-5090_tensorrt_fp32": 0.673345666108175,
+   "bench-thor_tensorrt_fp16": 0.6733390566326954,
+   "bench-thor_tensorrt_fp32": 0.6734689021781597,
+   "bench-thor_tensorrt_int8": 0.6567717258988123,
+   "field-orin_tensorrt_fp16": 0.6732294358492774,
+   "field-orin_tensorrt_fp32": 0.673432793968124,
+   "field-orin_tensorrt_int8": 0.6601463614771284
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6617119621896028,
+   "bench-5090_tensorrt_fp32": 0.6619775128864491,
+   "bench-thor_tensorrt_fp16": 0.6617637954193374,
+   "bench-thor_tensorrt_fp32": 0.6620969960766024,
+   "bench-thor_tensorrt_int8": 0.6542414539476968,
+   "field-orin_tensorrt_fp16": 0.6620188530182131,
+   "field-orin_tensorrt_fp32": 0.6620353590930329,
+   "field-orin_tensorrt_int8": 0.6517886693126619
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6465252205969622,
+   "bench-5090_tensorrt_fp32": 0.6463769288318413,
+   "bench-thor_tensorrt_fp16": 0.646807945193961,
+   "bench-thor_tensorrt_fp32": 0.6466312726792489,
+   "bench-thor_tensorrt_int8": 0.6320274097932089,
+   "field-orin_tensorrt_fp16": 0.6468567833805184,
+   "field-orin_tensorrt_fp32": 0.6464296857793986,
+   "field-orin_tensorrt_int8": 0.6291000620086336
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6775201548298155,
+   "bench-5090_tensorrt_fp32": 0.6776416686391764,
+   "bench-thor_tensorrt_fp16": 0.6775283928786995,
+   "bench-thor_tensorrt_fp32": 0.6776201679213525,
+   "bench-thor_tensorrt_int8": 0.6626093977578992,
+   "field-orin_tensorrt_fp16": 0.6777048763856294,
+   "field-orin_tensorrt_fp32": 0.677651675311618,
+   "field-orin_tensorrt_int8": 0.6636637411907695
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6802277227265009,
+   "bench-5090_tensorrt_fp32": 0.6801124919679365,
+   "bench-thor_tensorrt_fp16": 0.6803511755777903,
+   "bench-thor_tensorrt_fp32": 0.6802407830559449,
+   "bench-thor_tensorrt_int8": 0.6636368761060855,
+   "field-orin_tensorrt_fp16": 0.6804608118102566,
+   "field-orin_tensorrt_fp32": 0.6802904577986929,
+   "field-orin_tensorrt_int8": 0.6646131615335578
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6767799915531394,
+   "bench-5090_tensorrt_fp32": 0.6766188653627047,
+   "bench-thor_tensorrt_fp16": 0.6778729781100685,
+   "bench-thor_tensorrt_fp32": 0.6767705096548426,
+   "bench-thor_tensorrt_int8": 0.6512186837903925,
+   "field-orin_tensorrt_fp16": 0.6780245481763923,
+   "field-orin_tensorrt_fp32": 0.6766747974481185,
+   "field-orin_tensorrt_int8": 0.6499915799170137
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6535288406658808,
+   "bench-5090_tensorrt_fp32": 0.6535060192732542,
+   "bench-thor_tensorrt_fp16": 0.655520262469508,
+   "bench-thor_tensorrt_fp32": 0.6538151783588856,
+   "bench-thor_tensorrt_int8": 0.6456939480667775,
+   "field-orin_tensorrt_fp16": 0.6559227473976009,
+   "field-orin_tensorrt_fp32": 0.6535494430388105,
+   "field-orin_tensorrt_int8": 0.6464323656342351
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6364505932026573,
+   "bench-5090_tensorrt_fp32": 0.6364107314839336,
+   "bench-thor_tensorrt_fp16": 0.6371601683927497,
+   "bench-thor_tensorrt_fp32": 0.6364928983949704,
+   "bench-thor_tensorrt_int8": 0.6205563227552339,
+   "field-orin_tensorrt_fp16": 0.637442782939443,
+   "field-orin_tensorrt_fp32": 0.6363963445767093,
+   "field-orin_tensorrt_int8": 0.6199137207421601
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6764544954886657,
+   "bench-5090_tensorrt_fp32": 0.6764686879465754,
+   "bench-thor_tensorrt_fp16": 0.6765545286211918,
+   "bench-thor_tensorrt_fp32": 0.6764462863531852,
+   "bench-thor_tensorrt_int8": 0.6597466560472772,
+   "field-orin_tensorrt_fp16": 0.6768948089651372,
+   "field-orin_tensorrt_fp32": 0.6764437062155252,
+   "field-orin_tensorrt_int8": 0.6555831855201553
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6391284685177415,
+   "bench-5090_tensorrt_fp32": 0.6391652406250313,
+   "bench-thor_tensorrt_fp16": 0.641929728169945,
+   "bench-thor_tensorrt_fp32": 0.6393211773779331,
+   "bench-thor_tensorrt_int8": 0.6255467454165764,
+   "field-orin_tensorrt_fp16": 0.6424359858472808,
+   "field-orin_tensorrt_fp32": 0.6391811870225363,
+   "field-orin_tensorrt_int8": 0.6262835150342506
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6710748338916779,
+   "bench-5090_tensorrt_fp32": 0.6712327492566923,
+   "bench-thor_tensorrt_fp16": 0.6712282632331216,
+   "bench-thor_tensorrt_fp32": 0.6711862372288985,
+   "bench-thor_tensorrt_int8": 0.6548867476317239,
+   "field-orin_tensorrt_fp16": 0.6714335311305555,
+   "field-orin_tensorrt_fp32": 0.6712098640183475,
+   "field-orin_tensorrt_int8": 0.6569814460758876
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6860272635268897,
+   "bench-5090_tensorrt_fp32": 0.6858929328517763,
+   "bench-thor_tensorrt_fp16": 0.6888982487539898,
+   "bench-thor_tensorrt_fp32": 0.6859362288500266,
+   "bench-thor_tensorrt_int8": 0.6596371576842013,
+   "field-orin_tensorrt_fp16": 0.689122608874998,
+   "field-orin_tensorrt_fp32": 0.6859081634183637,
+   "field-orin_tensorrt_int8": 0.6657070464602866
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6457042078356849,
+   "bench-5090_tensorrt_fp32": 0.6458936148519315,
+   "bench-thor_tensorrt_fp16": 0.6458997135416713,
+   "bench-thor_tensorrt_fp32": 0.6458553069782794,
+   "bench-thor_tensorrt_int8": 0.634088931169688,
+   "field-orin_tensorrt_fp16": 0.6463266145979525,
+   "field-orin_tensorrt_fp32": 0.6459706626769414,
+   "field-orin_tensorrt_int8": 0.6355895063258525
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6721129391825066,
+   "bench-5090_tensorrt_fp32": 0.6720290614955743,
+   "bench-thor_tensorrt_fp16": 0.6743068262971615,
+   "bench-thor_tensorrt_fp32": 0.672110887433261,
+   "bench-thor_tensorrt_int8": 0.6636137852535802,
+   "field-orin_tensorrt_fp16": 0.6747420012719122,
+   "field-orin_tensorrt_fp32": 0.6720181580050513,
+   "field-orin_tensorrt_int8": 0.65829384432392
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6335960390066661,
+   "bench-5090_tensorrt_fp32": 0.6335112481240223,
+   "bench-thor_tensorrt_fp16": 0.6331127638670637,
+   "bench-thor_tensorrt_fp32": 0.6336690036611319,
+   "bench-thor_tensorrt_int8": 0.6188026644835154,
+   "field-orin_tensorrt_fp16": 0.6332022023192845,
+   "field-orin_tensorrt_fp32": 0.6337902090206466,
+   "field-orin_tensorrt_int8": 0.6195353212553943
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6554153623079028,
+   "bench-5090_tensorrt_fp32": 0.6553297116401942,
+   "bench-thor_tensorrt_fp16": 0.6575910808781223,
+   "bench-thor_tensorrt_fp32": 0.6555229996599338,
+   "bench-thor_tensorrt_int8": 0.6451021541958226,
+   "field-orin_tensorrt_fp16": 0.6578052335287551,
+   "field-orin_tensorrt_fp32": 0.6556279073157802,
+   "field-orin_tensorrt_int8": 0.6429785820568635
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6633602622063005,
+   "bench-5090_tensorrt_fp32": 0.6634969082397095,
+   "bench-thor_tensorrt_fp16": 0.6641711003285582,
+   "bench-thor_tensorrt_fp32": 0.6636001331430804,
+   "bench-thor_tensorrt_int8": 0.6489149269902204,
+   "field-orin_tensorrt_fp16": 0.6645317586062921,
+   "field-orin_tensorrt_fp32": 0.6634871486433247,
+   "field-orin_tensorrt_int8": 0.6497616884419005
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6662139582151224,
+   "bench-5090_tensorrt_fp32": 0.6662139826852638,
+   "bench-thor_tensorrt_fp16": 0.6663078044117188,
+   "bench-thor_tensorrt_fp32": 0.6663074149214493,
+   "bench-thor_tensorrt_int8": 0.6472779218594384,
+   "field-orin_tensorrt_fp16": 0.6666635030113393,
+   "field-orin_tensorrt_fp32": 0.6662097621322094,
+   "field-orin_tensorrt_int8": 0.6459856848888923
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6689526010184477,
+   "bench-5090_tensorrt_fp32": 0.6689915807730964,
+   "bench-thor_tensorrt_fp16": 0.6699661872173062,
+   "bench-thor_tensorrt_fp32": 0.6691938521721456,
+   "bench-thor_tensorrt_int8": 0.657237143400624,
+   "field-orin_tensorrt_fp16": 0.6699901950084661,
+   "field-orin_tensorrt_fp32": 0.6689982025245341,
+   "field-orin_tensorrt_int8": 0.6529236544721959
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6440098422441788,
+   "bench-5090_tensorrt_fp32": 0.6441720059069135,
+   "bench-thor_tensorrt_fp16": 0.6444659508977147,
+   "bench-thor_tensorrt_fp32": 0.6440399506642024,
+   "bench-thor_tensorrt_int8": 0.6308065369465672,
+   "field-orin_tensorrt_fp16": 0.6446561135219404,
+   "field-orin_tensorrt_fp32": 0.6441865611106808,
+   "field-orin_tensorrt_int8": 0.6348065159022294
+  },
+  {
+   "bench-5090_cuda_fp32": 0.674648967748505,
+   "bench-5090_tensorrt_fp32": 0.6746447496230799,
+   "bench-thor_tensorrt_fp16": 0.6746138498674152,
+   "bench-thor_tensorrt_fp32": 0.6746774613257627,
+   "bench-thor_tensorrt_int8": 0.6597555102415366,
+   "field-orin_tensorrt_fp16": 0.6746441654082025,
+   "field-orin_tensorrt_fp32": 0.6747654570144884,
+   "field-orin_tensorrt_int8": 0.655379668090129
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6627172918668142,
+   "bench-5090_tensorrt_fp32": 0.6625952094271149,
+   "bench-thor_tensorrt_fp16": 0.6634265823310795,
+   "bench-thor_tensorrt_fp32": 0.6627148744627126,
+   "bench-thor_tensorrt_int8": 0.656071191930549,
+   "field-orin_tensorrt_fp16": 0.6634151409618219,
+   "field-orin_tensorrt_fp32": 0.6627732930040671,
+   "field-orin_tensorrt_int8": 0.650094181228017
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6529259476018359,
+   "bench-5090_tensorrt_fp32": 0.6529649936255719,
+   "bench-thor_tensorrt_fp16": 0.6547886716840162,
+   "bench-thor_tensorrt_fp32": 0.6529151961512448,
+   "bench-thor_tensorrt_int8": 0.6341545064909863,
+   "field-orin_tensorrt_fp16": 0.6546051175942731,
+   "field-orin_tensorrt_fp32": 0.6531175207731872,
+   "field-orin_tensorrt_int8": 0.6359263230738418
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6861915196457341,
+   "bench-5090_tensorrt_fp32": 0.6861953702090602,
+   "bench-thor_tensorrt_fp16": 0.6866319577504653,
+   "bench-thor_tensorrt_fp32": 0.6862516221884029,
+   "bench-thor_tensorrt_int8": 0.6677627435346684,
+   "field-orin_tensorrt_fp16": 0.6867923710690337,
+   "field-orin_tensorrt_fp32": 0.6862619367774,
+   "field-orin_tensorrt_int8": 0.6688775736085226
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6798401475145196,
+   "bench-5090_tensorrt_fp32": 0.6798710541505494,
+   "bench-thor_tensorrt_fp16": 0.6811734500667774,
+   "bench-thor_tensorrt_fp32": 0.679694097502322,
+   "bench-thor_tensorrt_int8": 0.6668099903679654,
+   "field-orin_tensorrt_fp16": 0.681089495291821,
+   "field-orin_tensorrt_fp32": 0.6799329387308354,
+   "field-orin_tensorrt_int8": 0.6731925814571971
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6738715345858125,
+   "bench-5090_tensorrt_fp32": 0.6737734062697103,
+   "bench-thor_tensorrt_fp16": 0.6760293715285406,
+   "bench-thor_tensorrt_fp32": 0.6736988573404404,
+   "bench-thor_tensorrt_int8": 0.6491116080052175,
+   "field-orin_tensorrt_fp16": 0.6764514069698893,
+   "field-orin_tensorrt_fp32": 0.6737724521513403,
+   "field-orin_tensorrt_int8": 0.6529016753389827
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6681511185102331,
+   "bench-5090_tensorrt_fp32": 0.6684614805132835,
+   "bench-thor_tensorrt_fp16": 0.6691292820968278,
+   "bench-thor_tensorrt_fp32": 0.6684428962587895,
+   "bench-thor_tensorrt_int8": 0.6535176824915208,
+   "field-orin_tensorrt_fp16": 0.6690733232563938,
+   "field-orin_tensorrt_fp32": 0.6686327860307341,
+   "field-orin_tensorrt_int8": 0.649321105493398
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6716372362363631,
+   "bench-5090_tensorrt_fp32": 0.6719506992978868,
+   "bench-thor_tensorrt_fp16": 0.671817260432106,
+   "bench-thor_tensorrt_fp32": 0.6718089795517445,
+   "bench-thor_tensorrt_int8": 0.6571236226530566,
+   "field-orin_tensorrt_fp16": 0.672357381181886,
+   "field-orin_tensorrt_fp32": 0.6719650058317373,
+   "field-orin_tensorrt_int8": 0.6579991478349997
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6658314508852011,
+   "bench-5090_tensorrt_fp32": 0.6664012898727858,
+   "bench-thor_tensorrt_fp16": 0.6665538110272764,
+   "bench-thor_tensorrt_fp32": 0.6660255351732209,
+   "bench-thor_tensorrt_int8": 0.6548506205182616,
+   "field-orin_tensorrt_fp16": 0.66672760662957,
+   "field-orin_tensorrt_fp32": 0.6664726353966776,
+   "field-orin_tensorrt_int8": 0.6535660950306035
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6695562361777502,
+   "bench-5090_tensorrt_fp32": 0.6695438053034606,
+   "bench-thor_tensorrt_fp16": 0.6692874968907527,
+   "bench-thor_tensorrt_fp32": 0.6697127746902214,
+   "bench-thor_tensorrt_int8": 0.6502904407161804,
+   "field-orin_tensorrt_fp16": 0.6695189753696859,
+   "field-orin_tensorrt_fp32": 0.6696107776371626,
+   "field-orin_tensorrt_int8": 0.6433119442637398
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6510461424443246,
+   "bench-5090_tensorrt_fp32": 0.6513659956644114,
+   "bench-thor_tensorrt_fp16": 0.6513439964134654,
+   "bench-thor_tensorrt_fp32": 0.6512710907992887,
+   "bench-thor_tensorrt_int8": 0.6307993800022045,
+   "field-orin_tensorrt_fp16": 0.6514460169721542,
+   "field-orin_tensorrt_fp32": 0.6514575878677085,
+   "field-orin_tensorrt_int8": 0.6393992295864344
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6609410137230797,
+   "bench-5090_tensorrt_fp32": 0.6608455580158491,
+   "bench-thor_tensorrt_fp16": 0.6623656824668145,
+   "bench-thor_tensorrt_fp32": 0.6609050471895502,
+   "bench-thor_tensorrt_int8": 0.6330581965481124,
+   "field-orin_tensorrt_fp16": 0.6623626137070486,
+   "field-orin_tensorrt_fp32": 0.6610295278617844,
+   "field-orin_tensorrt_int8": 0.6330018356852499
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6768615993737178,
+   "bench-5090_tensorrt_fp32": 0.676693165086259,
+   "bench-thor_tensorrt_fp16": 0.6768435926419079,
+   "bench-thor_tensorrt_fp32": 0.6766318254905467,
+   "bench-thor_tensorrt_int8": 0.6657061828877306,
+   "field-orin_tensorrt_fp16": 0.6770740463617309,
+   "field-orin_tensorrt_fp32": 0.6767030342501762,
+   "field-orin_tensorrt_int8": 0.6640091658967231
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6700292338557322,
+   "bench-5090_tensorrt_fp32": 0.6700160153459244,
+   "bench-thor_tensorrt_fp16": 0.6724907227522717,
+   "bench-thor_tensorrt_fp32": 0.6701034544444645,
+   "bench-thor_tensorrt_int8": 0.6544676057187152,
+   "field-orin_tensorrt_fp16": 0.6725050721696311,
+   "field-orin_tensorrt_fp32": 0.670054566821428,
+   "field-orin_tensorrt_int8": 0.6582514691302249
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6242579371214969,
+   "bench-5090_tensorrt_fp32": 0.624301478309019,
+   "bench-thor_tensorrt_fp16": 0.6252115127103473,
+   "bench-thor_tensorrt_fp32": 0.6243740045466606,
+   "bench-thor_tensorrt_int8": 0.6143548411290319,
+   "field-orin_tensorrt_fp16": 0.6254687237498243,
+   "field-orin_tensorrt_fp32": 0.624326271256145,
+   "field-orin_tensorrt_int8": 0.6161097431930663
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6574213170660543,
+   "bench-5090_tensorrt_fp32": 0.6574529436561733,
+   "bench-thor_tensorrt_fp16": 0.6590799548518526,
+   "bench-thor_tensorrt_fp32": 0.6575649412000362,
+   "bench-thor_tensorrt_int8": 0.64329914714212,
+   "field-orin_tensorrt_fp16": 0.659273115703464,
+   "field-orin_tensorrt_fp32": 0.6574882614720398,
+   "field-orin_tensorrt_int8": 0.6371286208887268
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6492337787962463,
+   "bench-5090_tensorrt_fp32": 0.6494506536952491,
+   "bench-thor_tensorrt_fp16": 0.6503518741290508,
+   "bench-thor_tensorrt_fp32": 0.6495425616485722,
+   "bench-thor_tensorrt_int8": 0.6329070700230732,
+   "field-orin_tensorrt_fp16": 0.6505233085470877,
+   "field-orin_tensorrt_fp32": 0.6494349221710016,
+   "field-orin_tensorrt_int8": 0.6349663636641625
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6650846359349161,
+   "bench-5090_tensorrt_fp32": 0.6649864676402615,
+   "bench-thor_tensorrt_fp16": 0.6657501877030108,
+   "bench-thor_tensorrt_fp32": 0.6650761836455396,
+   "bench-thor_tensorrt_int8": 0.6583143973503867,
+   "field-orin_tensorrt_fp16": 0.6658972758046473,
+   "field-orin_tensorrt_fp32": 0.6649876669116752,
+   "field-orin_tensorrt_int8": 0.6510771409800733
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6654724926702156,
+   "bench-5090_tensorrt_fp32": 0.6653781661324359,
+   "bench-thor_tensorrt_fp16": 0.6660705431159448,
+   "bench-thor_tensorrt_fp32": 0.6653694637200326,
+   "bench-thor_tensorrt_int8": 0.6489800068373435,
+   "field-orin_tensorrt_fp16": 0.6662416831509358,
+   "field-orin_tensorrt_fp32": 0.6653926139611165,
+   "field-orin_tensorrt_int8": 0.6465090046727595
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6696916147933434,
+   "bench-5090_tensorrt_fp32": 0.6696340685620974,
+   "bench-thor_tensorrt_fp16": 0.6695934615713779,
+   "bench-thor_tensorrt_fp32": 0.6697478563826481,
+   "bench-thor_tensorrt_int8": 0.661364011249805,
+   "field-orin_tensorrt_fp16": 0.6699337830094704,
+   "field-orin_tensorrt_fp32": 0.6697220010360239,
+   "field-orin_tensorrt_int8": 0.6596304796755786
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6787739074399964,
+   "bench-5090_tensorrt_fp32": 0.6788579279893984,
+   "bench-thor_tensorrt_fp16": 0.6787435052000391,
+   "bench-thor_tensorrt_fp32": 0.6790264877984591,
+   "bench-thor_tensorrt_int8": 0.6675318539927684,
+   "field-orin_tensorrt_fp16": 0.6792255637424105,
+   "field-orin_tensorrt_fp32": 0.6789562542613279,
+   "field-orin_tensorrt_int8": 0.6673007728557812
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6490157922672078,
+   "bench-5090_tensorrt_fp32": 0.6493587456866607,
+   "bench-thor_tensorrt_fp16": 0.6506682113141274,
+   "bench-thor_tensorrt_fp32": 0.6492520245253582,
+   "bench-thor_tensorrt_int8": 0.6358644931241602,
+   "field-orin_tensorrt_fp16": 0.6507228818332552,
+   "field-orin_tensorrt_fp32": 0.6492964401266839,
+   "field-orin_tensorrt_int8": 0.635109747988266
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6451193975803907,
+   "bench-5090_tensorrt_fp32": 0.6450269768619424,
+   "bench-thor_tensorrt_fp16": 0.6462413817592719,
+   "bench-thor_tensorrt_fp32": 0.6450958787788741,
+   "bench-thor_tensorrt_int8": 0.6257913553262885,
+   "field-orin_tensorrt_fp16": 0.6466857224760528,
+   "field-orin_tensorrt_fp32": 0.6450257267409992,
+   "field-orin_tensorrt_int8": 0.6262974268909641
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6613981060011029,
+   "bench-5090_tensorrt_fp32": 0.6615675524406206,
+   "bench-thor_tensorrt_fp16": 0.6628737200749854,
+   "bench-thor_tensorrt_fp32": 0.6613894866010002,
+   "bench-thor_tensorrt_int8": 0.6420844088820682,
+   "field-orin_tensorrt_fp16": 0.6630224636502305,
+   "field-orin_tensorrt_fp32": 0.6615546355672862,
+   "field-orin_tensorrt_int8": 0.640322621742135
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6576271239230926,
+   "bench-5090_tensorrt_fp32": 0.6572340447855389,
+   "bench-thor_tensorrt_fp16": 0.6574669277229639,
+   "bench-thor_tensorrt_fp32": 0.6579112580999429,
+   "bench-thor_tensorrt_int8": 0.6399585042005057,
+   "field-orin_tensorrt_fp16": 0.6576155932307586,
+   "field-orin_tensorrt_fp32": 0.6575801148498249,
+   "field-orin_tensorrt_int8": 0.636706739592292
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6832190992519207,
+   "bench-5090_tensorrt_fp32": 0.6831635206980047,
+   "bench-thor_tensorrt_fp16": 0.6839485778066068,
+   "bench-thor_tensorrt_fp32": 0.6830839017416901,
+   "bench-thor_tensorrt_int8": 0.6771259338984068,
+   "field-orin_tensorrt_fp16": 0.6841890043198914,
+   "field-orin_tensorrt_fp32": 0.6831627744874299,
+   "field-orin_tensorrt_int8": 0.6769620997200126
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6660032555218924,
+   "bench-5090_tensorrt_fp32": 0.6660687717157596,
+   "bench-thor_tensorrt_fp16": 0.6657646047578277,
+   "bench-thor_tensorrt_fp32": 0.665975968126043,
+   "bench-thor_tensorrt_int8": 0.6469570867340843,
+   "field-orin_tensorrt_fp16": 0.6659418901736068,
+   "field-orin_tensorrt_fp32": 0.666029925958811,
+   "field-orin_tensorrt_int8": 0.6558840672298565
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6565298081014346,
+   "bench-5090_tensorrt_fp32": 0.6564256441725239,
+   "bench-thor_tensorrt_fp16": 0.6593459145317133,
+   "bench-thor_tensorrt_fp32": 0.6566477821091232,
+   "bench-thor_tensorrt_int8": 0.6445451141517662,
+   "field-orin_tensorrt_fp16": 0.6593783615875641,
+   "field-orin_tensorrt_fp32": 0.6564593890979175,
+   "field-orin_tensorrt_int8": 0.6457266645976667
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6671575075067709,
+   "bench-5090_tensorrt_fp32": 0.6672576876906767,
+   "bench-thor_tensorrt_fp16": 0.6685846475223313,
+   "bench-thor_tensorrt_fp32": 0.6672468399354907,
+   "bench-thor_tensorrt_int8": 0.6516611266867912,
+   "field-orin_tensorrt_fp16": 0.6687075056625933,
+   "field-orin_tensorrt_fp32": 0.6672496965942575,
+   "field-orin_tensorrt_int8": 0.6512172668588221
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6652683675965607,
+   "bench-5090_tensorrt_fp32": 0.6653604204324566,
+   "bench-thor_tensorrt_fp16": 0.6665407662495313,
+   "bench-thor_tensorrt_fp32": 0.6655053234798582,
+   "bench-thor_tensorrt_int8": 0.6493091288581444,
+   "field-orin_tensorrt_fp16": 0.6664901911465875,
+   "field-orin_tensorrt_fp32": 0.6654172916587034,
+   "field-orin_tensorrt_int8": 0.655219810945995
+  },
+  {
+   "bench-5090_cuda_fp32": 0.67202775424671,
+   "bench-5090_tensorrt_fp32": 0.6720460877319201,
+   "bench-thor_tensorrt_fp16": 0.6720451927013839,
+   "bench-thor_tensorrt_fp32": 0.6718709301355668,
+   "bench-thor_tensorrt_int8": 0.6586056441559409,
+   "field-orin_tensorrt_fp16": 0.6723086128805362,
+   "field-orin_tensorrt_fp32": 0.6720934335636849,
+   "field-orin_tensorrt_int8": 0.6593977504671213
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6566359517783824,
+   "bench-5090_tensorrt_fp32": 0.6566594760185162,
+   "bench-thor_tensorrt_fp16": 0.656500156542871,
+   "bench-thor_tensorrt_fp32": 0.6568715365758531,
+   "bench-thor_tensorrt_int8": 0.6369030740611168,
+   "field-orin_tensorrt_fp16": 0.6567515424145314,
+   "field-orin_tensorrt_fp32": 0.6566467907507642,
+   "field-orin_tensorrt_int8": 0.6323918254706241
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6438106686106001,
+   "bench-5090_tensorrt_fp32": 0.6439394984309194,
+   "bench-thor_tensorrt_fp16": 0.6439981958473728,
+   "bench-thor_tensorrt_fp32": 0.6437880742368464,
+   "bench-thor_tensorrt_int8": 0.6279667377791903,
+   "field-orin_tensorrt_fp16": 0.6439877866381313,
+   "field-orin_tensorrt_fp32": 0.6439999989638858,
+   "field-orin_tensorrt_int8": 0.6289543894481251
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6598268102228309,
+   "bench-5090_tensorrt_fp32": 0.6598355600068547,
+   "bench-thor_tensorrt_fp16": 0.66065229842634,
+   "bench-thor_tensorrt_fp32": 0.6599166989242544,
+   "bench-thor_tensorrt_int8": 0.6370984077348587,
+   "field-orin_tensorrt_fp16": 0.6609162631934926,
+   "field-orin_tensorrt_fp32": 0.6598847947367643,
+   "field-orin_tensorrt_int8": 0.6380730082550684
+  },
+  {
+   "bench-5090_cuda_fp32": 0.651076214370542,
+   "bench-5090_tensorrt_fp32": 0.6511522113102653,
+   "bench-thor_tensorrt_fp16": 0.6509716806661139,
+   "bench-thor_tensorrt_fp32": 0.6510627247196699,
+   "bench-thor_tensorrt_int8": 0.638597856235279,
+   "field-orin_tensorrt_fp16": 0.6511921745596477,
+   "field-orin_tensorrt_fp32": 0.6513176122799919,
+   "field-orin_tensorrt_int8": 0.638666057848349
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6566324321030129,
+   "bench-5090_tensorrt_fp32": 0.6567740078778317,
+   "bench-thor_tensorrt_fp16": 0.6572373605698429,
+   "bench-thor_tensorrt_fp32": 0.6567938614224276,
+   "bench-thor_tensorrt_int8": 0.6444103716667118,
+   "field-orin_tensorrt_fp16": 0.6576027396733937,
+   "field-orin_tensorrt_fp32": 0.6567641041281327,
+   "field-orin_tensorrt_int8": 0.6399377148128541
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6656462586257421,
+   "bench-5090_tensorrt_fp32": 0.6656223241267738,
+   "bench-thor_tensorrt_fp16": 0.6669789119021836,
+   "bench-thor_tensorrt_fp32": 0.6656351968842538,
+   "bench-thor_tensorrt_int8": 0.6560488587631318,
+   "field-orin_tensorrt_fp16": 0.667239364125405,
+   "field-orin_tensorrt_fp32": 0.6656296388243071,
+   "field-orin_tensorrt_int8": 0.6537112781698623
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6643082769818767,
+   "bench-5090_tensorrt_fp32": 0.6642093981837958,
+   "bench-thor_tensorrt_fp16": 0.6644717554145082,
+   "bench-thor_tensorrt_fp32": 0.6642884858730452,
+   "bench-thor_tensorrt_int8": 0.6464945729595171,
+   "field-orin_tensorrt_fp16": 0.664606612152003,
+   "field-orin_tensorrt_fp32": 0.6643495492238692,
+   "field-orin_tensorrt_int8": 0.6481570310299748
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6618541516284431,
+   "bench-5090_tensorrt_fp32": 0.6617114984625212,
+   "bench-thor_tensorrt_fp16": 0.6619037054703661,
+   "bench-thor_tensorrt_fp32": 0.6621991851384867,
+   "bench-thor_tensorrt_int8": 0.6515315748258215,
+   "field-orin_tensorrt_fp16": 0.6618230127023863,
+   "field-orin_tensorrt_fp32": 0.6619115774411611,
+   "field-orin_tensorrt_int8": 0.6502038177248882
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6662821809158729,
+   "bench-5090_tensorrt_fp32": 0.666361328270841,
+   "bench-thor_tensorrt_fp16": 0.6662873023627248,
+   "bench-thor_tensorrt_fp32": 0.6665236496792157,
+   "bench-thor_tensorrt_int8": 0.6471671807169519,
+   "field-orin_tensorrt_fp16": 0.666858981315939,
+   "field-orin_tensorrt_fp32": 0.6663621594715148,
+   "field-orin_tensorrt_int8": 0.6452462713460815
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6492556385363254,
+   "bench-5090_tensorrt_fp32": 0.6495842290449095,
+   "bench-thor_tensorrt_fp16": 0.6509995643462996,
+   "bench-thor_tensorrt_fp32": 0.6493715181320499,
+   "bench-thor_tensorrt_int8": 0.6299271742136578,
+   "field-orin_tensorrt_fp16": 0.6509961387746577,
+   "field-orin_tensorrt_fp32": 0.6496812071322122,
+   "field-orin_tensorrt_int8": 0.6305909062716271
+  },
+  {
+   "bench-5090_cuda_fp32": 0.66065546920844,
+   "bench-5090_tensorrt_fp32": 0.6605559407692884,
+   "bench-thor_tensorrt_fp16": 0.661965276677222,
+   "bench-thor_tensorrt_fp32": 0.6605892035209964,
+   "bench-thor_tensorrt_int8": 0.6443943530574291,
+   "field-orin_tensorrt_fp16": 0.6623669269591005,
+   "field-orin_tensorrt_fp32": 0.6605771518975486,
+   "field-orin_tensorrt_int8": 0.6443041522550738
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6642144965007004,
+   "bench-5090_tensorrt_fp32": 0.6645354890022598,
+   "bench-thor_tensorrt_fp16": 0.66659167967739,
+   "bench-thor_tensorrt_fp32": 0.6642401178987379,
+   "bench-thor_tensorrt_int8": 0.6448949002469462,
+   "field-orin_tensorrt_fp16": 0.6668935186542984,
+   "field-orin_tensorrt_fp32": 0.6645291608176518,
+   "field-orin_tensorrt_int8": 0.6487613446687632
+  },
+  {
+   "bench-5090_cuda_fp32": 0.661650871340013,
+   "bench-5090_tensorrt_fp32": 0.6616528258986728,
+   "bench-thor_tensorrt_fp16": 0.6621346699916512,
+   "bench-thor_tensorrt_fp32": 0.6617881966099561,
+   "bench-thor_tensorrt_int8": 0.6576879998941075,
+   "field-orin_tensorrt_fp16": 0.6622135498174966,
+   "field-orin_tensorrt_fp32": 0.6617648473486691,
+   "field-orin_tensorrt_int8": 0.6506085968650137
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6602605345226681,
+   "bench-5090_tensorrt_fp32": 0.660553142458679,
+   "bench-thor_tensorrt_fp16": 0.6624414516833435,
+   "bench-thor_tensorrt_fp32": 0.660405934996768,
+   "bench-thor_tensorrt_int8": 0.6427086352583115,
+   "field-orin_tensorrt_fp16": 0.6627142959629634,
+   "field-orin_tensorrt_fp32": 0.6605163334166821,
+   "field-orin_tensorrt_int8": 0.6429299630043467
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6681399726881806,
+   "bench-5090_tensorrt_fp32": 0.6680974141711559,
+   "bench-thor_tensorrt_fp16": 0.668172606862859,
+   "bench-thor_tensorrt_fp32": 0.6683095319431838,
+   "bench-thor_tensorrt_int8": 0.6525434748717112,
+   "field-orin_tensorrt_fp16": 0.6683730160562306,
+   "field-orin_tensorrt_fp32": 0.6681445405618947,
+   "field-orin_tensorrt_int8": 0.6556885889229201
+  },
+  {
+   "bench-5090_cuda_fp32": 0.681803517850447,
+   "bench-5090_tensorrt_fp32": 0.6821254462665658,
+   "bench-thor_tensorrt_fp16": 0.6822140103863292,
+   "bench-thor_tensorrt_fp32": 0.6819181722017634,
+   "bench-thor_tensorrt_int8": 0.6676276660335428,
+   "field-orin_tensorrt_fp16": 0.6824229070967649,
+   "field-orin_tensorrt_fp32": 0.682123680501272,
+   "field-orin_tensorrt_int8": 0.6709091734770725
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6946403397544567,
+   "bench-5090_tensorrt_fp32": 0.6945808705671361,
+   "bench-thor_tensorrt_fp16": 0.6945517502508646,
+   "bench-thor_tensorrt_fp32": 0.6947026592706437,
+   "bench-thor_tensorrt_int8": 0.6760230050488333,
+   "field-orin_tensorrt_fp16": 0.6946431498943915,
+   "field-orin_tensorrt_fp32": 0.6945855169859954,
+   "field-orin_tensorrt_int8": 0.6769080928982872
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6455213853739801,
+   "bench-5090_tensorrt_fp32": 0.6456131794843786,
+   "bench-thor_tensorrt_fp16": 0.6455947232851849,
+   "bench-thor_tensorrt_fp32": 0.6455321031678838,
+   "bench-thor_tensorrt_int8": 0.6341419126004966,
+   "field-orin_tensorrt_fp16": 0.6458652714603367,
+   "field-orin_tensorrt_fp32": 0.6456271148568375,
+   "field-orin_tensorrt_int8": 0.6325888092101395
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6639696939946087,
+   "bench-5090_tensorrt_fp32": 0.6639836380977387,
+   "bench-thor_tensorrt_fp16": 0.6655508018302217,
+   "bench-thor_tensorrt_fp32": 0.6639655154103048,
+   "bench-thor_tensorrt_int8": 0.6458379198075077,
+   "field-orin_tensorrt_fp16": 0.6656225497817466,
+   "field-orin_tensorrt_fp32": 0.6639765888721396,
+   "field-orin_tensorrt_int8": 0.6475166056889584
+  },
+  {
+   "bench-5090_cuda_fp32": 0.7032402188849023,
+   "bench-5090_tensorrt_fp32": 0.7033055292278821,
+   "bench-thor_tensorrt_fp16": 0.7032497687047572,
+   "bench-thor_tensorrt_fp32": 0.7033062704029842,
+   "bench-thor_tensorrt_int8": 0.6847773545916508,
+   "field-orin_tensorrt_fp16": 0.7032981047669646,
+   "field-orin_tensorrt_fp32": 0.7033392730174494,
+   "field-orin_tensorrt_int8": 0.6838291966735313
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6595973039011988,
+   "bench-5090_tensorrt_fp32": 0.6597483910437584,
+   "bench-thor_tensorrt_fp16": 0.6616779281364075,
+   "bench-thor_tensorrt_fp32": 0.659892203692587,
+   "bench-thor_tensorrt_int8": 0.6373189063960596,
+   "field-orin_tensorrt_fp16": 0.6618032683924145,
+   "field-orin_tensorrt_fp32": 0.6597464074939564,
+   "field-orin_tensorrt_int8": 0.6390679388952086
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6597594984467722,
+   "bench-5090_tensorrt_fp32": 0.659913734600318,
+   "bench-thor_tensorrt_fp16": 0.6610019582524993,
+   "bench-thor_tensorrt_fp32": 0.6597490304684691,
+   "bench-thor_tensorrt_int8": 0.6492631713896098,
+   "field-orin_tensorrt_fp16": 0.6610353498407062,
+   "field-orin_tensorrt_fp32": 0.6599256759913322,
+   "field-orin_tensorrt_int8": 0.6494136131916479
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6672628523419188,
+   "bench-5090_tensorrt_fp32": 0.6673170947392352,
+   "bench-thor_tensorrt_fp16": 0.6671943360413024,
+   "bench-thor_tensorrt_fp32": 0.6673341239646148,
+   "bench-thor_tensorrt_int8": 0.6393249110880779,
+   "field-orin_tensorrt_fp16": 0.6675624766650706,
+   "field-orin_tensorrt_fp32": 0.667339979454441,
+   "field-orin_tensorrt_int8": 0.6376181865608682
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6573274014994201,
+   "bench-5090_tensorrt_fp32": 0.6575947049185574,
+   "bench-thor_tensorrt_fp16": 0.6575895878797146,
+   "bench-thor_tensorrt_fp32": 0.6574434408011803,
+   "bench-thor_tensorrt_int8": 0.6360352823334848,
+   "field-orin_tensorrt_fp16": 0.6578818352288838,
+   "field-orin_tensorrt_fp32": 0.6576767761393773,
+   "field-orin_tensorrt_int8": 0.6377303153618304
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6570584317005683,
+   "bench-5090_tensorrt_fp32": 0.657062259464969,
+   "bench-thor_tensorrt_fp16": 0.6621026922722637,
+   "bench-thor_tensorrt_fp32": 0.6570807294571467,
+   "bench-thor_tensorrt_int8": 0.6418212845602197,
+   "field-orin_tensorrt_fp16": 0.6620123224189869,
+   "field-orin_tensorrt_fp32": 0.6572907335521841,
+   "field-orin_tensorrt_int8": 0.6318426543912952
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6780751423837417,
+   "bench-5090_tensorrt_fp32": 0.6780489480788114,
+   "bench-thor_tensorrt_fp16": 0.6814198381862786,
+   "bench-thor_tensorrt_fp32": 0.6780437863544531,
+   "bench-thor_tensorrt_int8": 0.6524216078438531,
+   "field-orin_tensorrt_fp16": 0.6816011426888954,
+   "field-orin_tensorrt_fp32": 0.6781580536540556,
+   "field-orin_tensorrt_int8": 0.6561685655777006
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6641477017474613,
+   "bench-5090_tensorrt_fp32": 0.6642020000586685,
+   "bench-thor_tensorrt_fp16": 0.6642361457922336,
+   "bench-thor_tensorrt_fp32": 0.6643119845273657,
+   "bench-thor_tensorrt_int8": 0.6484494484378142,
+   "field-orin_tensorrt_fp16": 0.6643470931813944,
+   "field-orin_tensorrt_fp32": 0.6642270304585891,
+   "field-orin_tensorrt_int8": 0.6491199882602765
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6603326931173289,
+   "bench-5090_tensorrt_fp32": 0.6606414016591582,
+   "bench-thor_tensorrt_fp16": 0.6611498942086673,
+   "bench-thor_tensorrt_fp32": 0.6604683600195772,
+   "bench-thor_tensorrt_int8": 0.6410882182293512,
+   "field-orin_tensorrt_fp16": 0.6613423821347933,
+   "field-orin_tensorrt_fp32": 0.660633100226479,
+   "field-orin_tensorrt_int8": 0.6453126570194869
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6651497042519128,
+   "bench-5090_tensorrt_fp32": 0.6651870798131566,
+   "bench-thor_tensorrt_fp16": 0.6662668660370052,
+   "bench-thor_tensorrt_fp32": 0.6652572369880354,
+   "bench-thor_tensorrt_int8": 0.6475983987712279,
+   "field-orin_tensorrt_fp16": 0.6666197013697198,
+   "field-orin_tensorrt_fp32": 0.6651952585491289,
+   "field-orin_tensorrt_int8": 0.6488830963568014
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6775709891705445,
+   "bench-5090_tensorrt_fp32": 0.6774785121826294,
+   "bench-thor_tensorrt_fp16": 0.6770019011732886,
+   "bench-thor_tensorrt_fp32": 0.6776872262202428,
+   "bench-thor_tensorrt_int8": 0.6643448952616955,
+   "field-orin_tensorrt_fp16": 0.6771421275668681,
+   "field-orin_tensorrt_fp32": 0.6775867790291101,
+   "field-orin_tensorrt_int8": 0.6637435013164416
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6447261347186833,
+   "bench-5090_tensorrt_fp32": 0.6447715735646743,
+   "bench-thor_tensorrt_fp16": 0.6448009566744707,
+   "bench-thor_tensorrt_fp32": 0.6448682419568863,
+   "bench-thor_tensorrt_int8": 0.6316372887185598,
+   "field-orin_tensorrt_fp16": 0.644858150132593,
+   "field-orin_tensorrt_fp32": 0.6447542792726769,
+   "field-orin_tensorrt_int8": 0.6315226970895059
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6641280947467215,
+   "bench-5090_tensorrt_fp32": 0.6641003683668857,
+   "bench-thor_tensorrt_fp16": 0.6653751020306814,
+   "bench-thor_tensorrt_fp32": 0.6641910880925508,
+   "bench-thor_tensorrt_int8": 0.6531630634865465,
+   "field-orin_tensorrt_fp16": 0.6655048411936171,
+   "field-orin_tensorrt_fp32": 0.6641527600511618,
+   "field-orin_tensorrt_int8": 0.6572646850370932
+  },
+  {
+   "bench-5090_cuda_fp32": 0.668039427757515,
+   "bench-5090_tensorrt_fp32": 0.6680043164743877,
+   "bench-thor_tensorrt_fp16": 0.667969117714713,
+   "bench-thor_tensorrt_fp32": 0.6680292193569728,
+   "bench-thor_tensorrt_int8": 0.6513903653640717,
+   "field-orin_tensorrt_fp16": 0.6685985890167334,
+   "field-orin_tensorrt_fp32": 0.6680643808196415,
+   "field-orin_tensorrt_int8": 0.6517838184814363
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6697760063894767,
+   "bench-5090_tensorrt_fp32": 0.669793131203981,
+   "bench-thor_tensorrt_fp16": 0.6699268642028047,
+   "bench-thor_tensorrt_fp32": 0.6699317803785693,
+   "bench-thor_tensorrt_int8": 0.6573735681198665,
+   "field-orin_tensorrt_fp16": 0.6701829832803128,
+   "field-orin_tensorrt_fp32": 0.669806215011945,
+   "field-orin_tensorrt_int8": 0.6568374376280041
+  },
+  {
+   "bench-5090_cuda_fp32": 0.661242551559272,
+   "bench-5090_tensorrt_fp32": 0.6615183589202278,
+   "bench-thor_tensorrt_fp16": 0.6622707886056816,
+   "bench-thor_tensorrt_fp32": 0.6614955603128259,
+   "bench-thor_tensorrt_int8": 0.6492304238473566,
+   "field-orin_tensorrt_fp16": 0.6623304588950459,
+   "field-orin_tensorrt_fp32": 0.6615366886548611,
+   "field-orin_tensorrt_int8": 0.6491944728611311
+  },
+  {
+   "bench-5090_cuda_fp32": 0.699646835711032,
+   "bench-5090_tensorrt_fp32": 0.6995901431074258,
+   "bench-thor_tensorrt_fp16": 0.6995541099763256,
+   "bench-thor_tensorrt_fp32": 0.6998620652292316,
+   "bench-thor_tensorrt_int8": 0.6855664468124043,
+   "field-orin_tensorrt_fp16": 0.7001628262280112,
+   "field-orin_tensorrt_fp32": 0.6997206038502303,
+   "field-orin_tensorrt_int8": 0.685126674226994
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6710641382714642,
+   "bench-5090_tensorrt_fp32": 0.6709833092350833,
+   "bench-thor_tensorrt_fp16": 0.6721581454599059,
+   "bench-thor_tensorrt_fp32": 0.6711151555437909,
+   "bench-thor_tensorrt_int8": 0.6519272575363001,
+   "field-orin_tensorrt_fp16": 0.6721828984291577,
+   "field-orin_tensorrt_fp32": 0.671104600358403,
+   "field-orin_tensorrt_int8": 0.6534775617347293
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6738692759332424,
+   "bench-5090_tensorrt_fp32": 0.6739375614778352,
+   "bench-thor_tensorrt_fp16": 0.6741264095073679,
+   "bench-thor_tensorrt_fp32": 0.6738416613360253,
+   "bench-thor_tensorrt_int8": 0.6591381458157825,
+   "field-orin_tensorrt_fp16": 0.674423916695205,
+   "field-orin_tensorrt_fp32": 0.674063316111662,
+   "field-orin_tensorrt_int8": 0.6571278955994464
+  },
+  {
+   "bench-5090_cuda_fp32": 0.662798505472187,
+   "bench-5090_tensorrt_fp32": 0.6628438981406969,
+   "bench-thor_tensorrt_fp16": 0.6628721051145803,
+   "bench-thor_tensorrt_fp32": 0.662822186532625,
+   "bench-thor_tensorrt_int8": 0.6511583188151028,
+   "field-orin_tensorrt_fp16": 0.6631381567688629,
+   "field-orin_tensorrt_fp32": 0.6628897556054533,
+   "field-orin_tensorrt_int8": 0.645645685779835
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6515399396969616,
+   "bench-5090_tensorrt_fp32": 0.6515421337696669,
+   "bench-thor_tensorrt_fp16": 0.6515499889939967,
+   "bench-thor_tensorrt_fp32": 0.6520353599034433,
+   "bench-thor_tensorrt_int8": 0.628424119947787,
+   "field-orin_tensorrt_fp16": 0.6517939642854391,
+   "field-orin_tensorrt_fp32": 0.6515309655474298,
+   "field-orin_tensorrt_int8": 0.6344460646928118
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6753203218196326,
+   "bench-5090_tensorrt_fp32": 0.6754005993691226,
+   "bench-thor_tensorrt_fp16": 0.6768287873022737,
+   "bench-thor_tensorrt_fp32": 0.6754021026514703,
+   "bench-thor_tensorrt_int8": 0.6616550263169441,
+   "field-orin_tensorrt_fp16": 0.6768503355852966,
+   "field-orin_tensorrt_fp32": 0.6754671045897456,
+   "field-orin_tensorrt_int8": 0.6576440928354786
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6632147729218283,
+   "bench-5090_tensorrt_fp32": 0.6630058992106965,
+   "bench-thor_tensorrt_fp16": 0.6637004727651454,
+   "bench-thor_tensorrt_fp32": 0.6633301102145128,
+   "bench-thor_tensorrt_int8": 0.6484966374335333,
+   "field-orin_tensorrt_fp16": 0.6639597394442165,
+   "field-orin_tensorrt_fp32": 0.6632400849201171,
+   "field-orin_tensorrt_int8": 0.6447800905979987
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6634728048375821,
+   "bench-5090_tensorrt_fp32": 0.6637557006556265,
+   "bench-thor_tensorrt_fp16": 0.6643798844696777,
+   "bench-thor_tensorrt_fp32": 0.6636204839588884,
+   "bench-thor_tensorrt_int8": 0.6485071933293898,
+   "field-orin_tensorrt_fp16": 0.6646236096215026,
+   "field-orin_tensorrt_fp32": 0.663826519044715,
+   "field-orin_tensorrt_int8": 0.64792561477728
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6687507222729262,
+   "bench-5090_tensorrt_fp32": 0.6686782633261333,
+   "bench-thor_tensorrt_fp16": 0.6687099188549298,
+   "bench-thor_tensorrt_fp32": 0.6687511999614536,
+   "bench-thor_tensorrt_int8": 0.6523335449491272,
+   "field-orin_tensorrt_fp16": 0.6689002813604404,
+   "field-orin_tensorrt_fp32": 0.6688127528556616,
+   "field-orin_tensorrt_int8": 0.6527853297637224
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6698563543622013,
+   "bench-5090_tensorrt_fp32": 0.6699083246965795,
+   "bench-thor_tensorrt_fp16": 0.6698228980186992,
+   "bench-thor_tensorrt_fp32": 0.6699652808754505,
+   "bench-thor_tensorrt_int8": 0.6471094617031835,
+   "field-orin_tensorrt_fp16": 0.6700190982784662,
+   "field-orin_tensorrt_fp32": 0.6698630793705462,
+   "field-orin_tensorrt_int8": 0.6352267698129563
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6588713161543759,
+   "bench-5090_tensorrt_fp32": 0.659091415345136,
+   "bench-thor_tensorrt_fp16": 0.6623515254082764,
+   "bench-thor_tensorrt_fp32": 0.6588997436375859,
+   "bench-thor_tensorrt_int8": 0.6480933203500133,
+   "field-orin_tensorrt_fp16": 0.6624969173767619,
+   "field-orin_tensorrt_fp32": 0.6592658264078584,
+   "field-orin_tensorrt_int8": 0.6490750688464182
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6523230389791984,
+   "bench-5090_tensorrt_fp32": 0.6523978341828917,
+   "bench-thor_tensorrt_fp16": 0.6543839018547362,
+   "bench-thor_tensorrt_fp32": 0.6524357369073431,
+   "bench-thor_tensorrt_int8": 0.6341551007626458,
+   "field-orin_tensorrt_fp16": 0.6547485785664451,
+   "field-orin_tensorrt_fp32": 0.6524707717485734,
+   "field-orin_tensorrt_int8": 0.633864753767027
+  },
+  {
+   "bench-5090_cuda_fp32": 0.67027139389446,
+   "bench-5090_tensorrt_fp32": 0.6700822356935514,
+   "bench-thor_tensorrt_fp16": 0.6712692037546477,
+   "bench-thor_tensorrt_fp32": 0.6701204624699914,
+   "bench-thor_tensorrt_int8": 0.6533762373382637,
+   "field-orin_tensorrt_fp16": 0.6716508581428425,
+   "field-orin_tensorrt_fp32": 0.6701389830834387,
+   "field-orin_tensorrt_int8": 0.6530408672582663
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6646784463937814,
+   "bench-5090_tensorrt_fp32": 0.664431986207548,
+   "bench-thor_tensorrt_fp16": 0.6650908426174104,
+   "bench-thor_tensorrt_fp32": 0.6646859815920573,
+   "bench-thor_tensorrt_int8": 0.6344583862377404,
+   "field-orin_tensorrt_fp16": 0.665323945570382,
+   "field-orin_tensorrt_fp32": 0.6645745741147021,
+   "field-orin_tensorrt_int8": 0.6406810379789936
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6703951353120043,
+   "bench-5090_tensorrt_fp32": 0.6705077751940932,
+   "bench-thor_tensorrt_fp16": 0.6711025644625828,
+   "bench-thor_tensorrt_fp32": 0.6707065381437346,
+   "bench-thor_tensorrt_int8": 0.65605294023928,
+   "field-orin_tensorrt_fp16": 0.6715443798120587,
+   "field-orin_tensorrt_fp32": 0.6705704846541681,
+   "field-orin_tensorrt_int8": 0.6567426987900244
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6826527204883123,
+   "bench-5090_tensorrt_fp32": 0.6826152011909457,
+   "bench-thor_tensorrt_fp16": 0.684017862830428,
+   "bench-thor_tensorrt_fp32": 0.6828916036673799,
+   "bench-thor_tensorrt_int8": 0.6685395186087689,
+   "field-orin_tensorrt_fp16": 0.6841135931299883,
+   "field-orin_tensorrt_fp32": 0.6826444686746787,
+   "field-orin_tensorrt_int8": 0.6703026039733754
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6750360839090607,
+   "bench-5090_tensorrt_fp32": 0.675137289097198,
+   "bench-thor_tensorrt_fp16": 0.676443786219409,
+   "bench-thor_tensorrt_fp32": 0.6752608807706882,
+   "bench-thor_tensorrt_int8": 0.6482268992210171,
+   "field-orin_tensorrt_fp16": 0.6766293197254059,
+   "field-orin_tensorrt_fp32": 0.67512546913969,
+   "field-orin_tensorrt_int8": 0.6521260936889037
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6489646589903502,
+   "bench-5090_tensorrt_fp32": 0.6489533740842999,
+   "bench-thor_tensorrt_fp16": 0.6490405469638735,
+   "bench-thor_tensorrt_fp32": 0.6490795196548006,
+   "bench-thor_tensorrt_int8": 0.6276901121186719,
+   "field-orin_tensorrt_fp16": 0.6494926579976413,
+   "field-orin_tensorrt_fp32": 0.6489779988389124,
+   "field-orin_tensorrt_int8": 0.631451924432795
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6389310871779266,
+   "bench-5090_tensorrt_fp32": 0.6389200729868422,
+   "bench-thor_tensorrt_fp16": 0.640163515089982,
+   "bench-thor_tensorrt_fp32": 0.6387328597344658,
+   "bench-thor_tensorrt_int8": 0.6227289099813568,
+   "field-orin_tensorrt_fp16": 0.6403502729383087,
+   "field-orin_tensorrt_fp32": 0.63898736744765,
+   "field-orin_tensorrt_int8": 0.6279105702338134
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6519560530733882,
+   "bench-5090_tensorrt_fp32": 0.6518850826661439,
+   "bench-thor_tensorrt_fp16": 0.6518633411587266,
+   "bench-thor_tensorrt_fp32": 0.6522902543031095,
+   "bench-thor_tensorrt_int8": 0.6311683069378295,
+   "field-orin_tensorrt_fp16": 0.6520295399594496,
+   "field-orin_tensorrt_fp32": 0.651857236733829,
+   "field-orin_tensorrt_int8": 0.6289992288724292
+  },
+  {
+   "bench-5090_cuda_fp32": 0.656278643933123,
+   "bench-5090_tensorrt_fp32": 0.6562683390967117,
+   "bench-thor_tensorrt_fp16": 0.6572527460192041,
+   "bench-thor_tensorrt_fp32": 0.6565971491278112,
+   "bench-thor_tensorrt_int8": 0.6400845513483975,
+   "field-orin_tensorrt_fp16": 0.6574537999376234,
+   "field-orin_tensorrt_fp32": 0.6562855076286886,
+   "field-orin_tensorrt_int8": 0.636173605595258
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6474972078747983,
+   "bench-5090_tensorrt_fp32": 0.6476111337803782,
+   "bench-thor_tensorrt_fp16": 0.6484584942571692,
+   "bench-thor_tensorrt_fp32": 0.6475304802842975,
+   "bench-thor_tensorrt_int8": 0.6332171155832322,
+   "field-orin_tensorrt_fp16": 0.6488466650942198,
+   "field-orin_tensorrt_fp32": 0.6476476614853126,
+   "field-orin_tensorrt_int8": 0.6324127736332452
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6665040031078333,
+   "bench-5090_tensorrt_fp32": 0.6665250426168131,
+   "bench-thor_tensorrt_fp16": 0.6686512986595056,
+   "bench-thor_tensorrt_fp32": 0.6667700447005658,
+   "bench-thor_tensorrt_int8": 0.654610275242489,
+   "field-orin_tensorrt_fp16": 0.6685939040891382,
+   "field-orin_tensorrt_fp32": 0.6666559533361011,
+   "field-orin_tensorrt_int8": 0.6532475963755581
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6546875139563141,
+   "bench-5090_tensorrt_fp32": 0.6546666931029087,
+   "bench-thor_tensorrt_fp16": 0.6545791828229018,
+   "bench-thor_tensorrt_fp32": 0.654670843027464,
+   "bench-thor_tensorrt_int8": 0.630236320417284,
+   "field-orin_tensorrt_fp16": 0.6548347220338917,
+   "field-orin_tensorrt_fp32": 0.6547622180488755,
+   "field-orin_tensorrt_int8": 0.6387330125592382
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6828178390469187,
+   "bench-5090_tensorrt_fp32": 0.6828113685917836,
+   "bench-thor_tensorrt_fp16": 0.684504147219559,
+   "bench-thor_tensorrt_fp32": 0.682901718749848,
+   "bench-thor_tensorrt_int8": 0.6689305509577562,
+   "field-orin_tensorrt_fp16": 0.6848077304563942,
+   "field-orin_tensorrt_fp32": 0.6827896695967136,
+   "field-orin_tensorrt_int8": 0.6757348765569965
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6631669219397576,
+   "bench-5090_tensorrt_fp32": 0.6632572120462227,
+   "bench-thor_tensorrt_fp16": 0.6647467931669917,
+   "bench-thor_tensorrt_fp32": 0.6631255676842638,
+   "bench-thor_tensorrt_int8": 0.654112798855454,
+   "field-orin_tensorrt_fp16": 0.6649634855486036,
+   "field-orin_tensorrt_fp32": 0.6633726721874023,
+   "field-orin_tensorrt_int8": 0.6504037781365639
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6464419574826734,
+   "bench-5090_tensorrt_fp32": 0.6466332210254533,
+   "bench-thor_tensorrt_fp16": 0.6465048569636667,
+   "bench-thor_tensorrt_fp32": 0.6463890221972095,
+   "bench-thor_tensorrt_int8": 0.619691672432413,
+   "field-orin_tensorrt_fp16": 0.6465517795520526,
+   "field-orin_tensorrt_fp32": 0.6466330539825209,
+   "field-orin_tensorrt_int8": 0.6240504574095314
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6427641230855159,
+   "bench-5090_tensorrt_fp32": 0.6428221630794922,
+   "bench-thor_tensorrt_fp16": 0.6435257586310134,
+   "bench-thor_tensorrt_fp32": 0.6430350170977247,
+   "bench-thor_tensorrt_int8": 0.6305237109528808,
+   "field-orin_tensorrt_fp16": 0.6434055587247819,
+   "field-orin_tensorrt_fp32": 0.6428024511911559,
+   "field-orin_tensorrt_int8": 0.6312923247316213
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6503770311426395,
+   "bench-5090_tensorrt_fp32": 0.6502182606077406,
+   "bench-thor_tensorrt_fp16": 0.6503579297075052,
+   "bench-thor_tensorrt_fp32": 0.6505989367440641,
+   "bench-thor_tensorrt_int8": 0.6359236985577815,
+   "field-orin_tensorrt_fp16": 0.6509157198178256,
+   "field-orin_tensorrt_fp32": 0.6503769482238374,
+   "field-orin_tensorrt_int8": 0.624724470070467
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6623354712119996,
+   "bench-5090_tensorrt_fp32": 0.6623089831549407,
+   "bench-thor_tensorrt_fp16": 0.6630658240223608,
+   "bench-thor_tensorrt_fp32": 0.6622920330120642,
+   "bench-thor_tensorrt_int8": 0.6447493780028168,
+   "field-orin_tensorrt_fp16": 0.6631514216615232,
+   "field-orin_tensorrt_fp32": 0.6623039399541314,
+   "field-orin_tensorrt_int8": 0.6489967287191198
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6733593328901424,
+   "bench-5090_tensorrt_fp32": 0.6732982891002545,
+   "bench-thor_tensorrt_fp16": 0.6753745701264131,
+   "bench-thor_tensorrt_fp32": 0.6731625114120914,
+   "bench-thor_tensorrt_int8": 0.6577962956202155,
+   "field-orin_tensorrt_fp16": 0.6757515114240994,
+   "field-orin_tensorrt_fp32": 0.6733509770673433,
+   "field-orin_tensorrt_int8": 0.6548993969144427
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6740622798610233,
+   "bench-5090_tensorrt_fp32": 0.6740122846589923,
+   "bench-thor_tensorrt_fp16": 0.6759154550477086,
+   "bench-thor_tensorrt_fp32": 0.6744407709905376,
+   "bench-thor_tensorrt_int8": 0.6593701636530008,
+   "field-orin_tensorrt_fp16": 0.6762743073959298,
+   "field-orin_tensorrt_fp32": 0.6741034427554106,
+   "field-orin_tensorrt_int8": 0.658138095082821
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6710632896061189,
+   "bench-5090_tensorrt_fp32": 0.6712596681130781,
+   "bench-thor_tensorrt_fp16": 0.6713654499844335,
+   "bench-thor_tensorrt_fp32": 0.6712026943967142,
+   "bench-thor_tensorrt_int8": 0.6588351208398,
+   "field-orin_tensorrt_fp16": 0.6718453677472072,
+   "field-orin_tensorrt_fp32": 0.671395930700993,
+   "field-orin_tensorrt_int8": 0.6567754697604401
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6764539196607064,
+   "bench-5090_tensorrt_fp32": 0.6764766997523243,
+   "bench-thor_tensorrt_fp16": 0.678525523939432,
+   "bench-thor_tensorrt_fp32": 0.6764580621432936,
+   "bench-thor_tensorrt_int8": 0.6647400107976739,
+   "field-orin_tensorrt_fp16": 0.6787502865580601,
+   "field-orin_tensorrt_fp32": 0.6765099111531754,
+   "field-orin_tensorrt_int8": 0.6626185665875683
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6457382167094594,
+   "bench-5090_tensorrt_fp32": 0.6457921788220866,
+   "bench-thor_tensorrt_fp16": 0.6481856791385283,
+   "bench-thor_tensorrt_fp32": 0.645656862980436,
+   "bench-thor_tensorrt_int8": 0.6293439473729324,
+   "field-orin_tensorrt_fp16": 0.6483025139348548,
+   "field-orin_tensorrt_fp32": 0.6458075338106002,
+   "field-orin_tensorrt_int8": 0.6293327624484528
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6532173506258451,
+   "bench-5090_tensorrt_fp32": 0.6532273391895528,
+   "bench-thor_tensorrt_fp16": 0.6530088257951736,
+   "bench-thor_tensorrt_fp32": 0.6535576109125709,
+   "bench-thor_tensorrt_int8": 0.6384043965688031,
+   "field-orin_tensorrt_fp16": 0.6534935318443053,
+   "field-orin_tensorrt_fp32": 0.6532268528739946,
+   "field-orin_tensorrt_int8": 0.6381519981163983
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6434835688236252,
+   "bench-5090_tensorrt_fp32": 0.6433350538741386,
+   "bench-thor_tensorrt_fp16": 0.6458939849813944,
+   "bench-thor_tensorrt_fp32": 0.6436125560861965,
+   "bench-thor_tensorrt_int8": 0.6313521480519185,
+   "field-orin_tensorrt_fp16": 0.6463849286809877,
+   "field-orin_tensorrt_fp32": 0.643416788439621,
+   "field-orin_tensorrt_int8": 0.6352490064301634
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6357504173263829,
+   "bench-5090_tensorrt_fp32": 0.6358580807580259,
+   "bench-thor_tensorrt_fp16": 0.6368297975498012,
+   "bench-thor_tensorrt_fp32": 0.6358150098510215,
+   "bench-thor_tensorrt_int8": 0.6197837710774147,
+   "field-orin_tensorrt_fp16": 0.6368457432563142,
+   "field-orin_tensorrt_fp32": 0.635833921375189,
+   "field-orin_tensorrt_int8": 0.6216943864376521
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6620567003581163,
+   "bench-5090_tensorrt_fp32": 0.6621926148249578,
+   "bench-thor_tensorrt_fp16": 0.6620966419792916,
+   "bench-thor_tensorrt_fp32": 0.6621237939756873,
+   "bench-thor_tensorrt_int8": 0.6448832997213233,
+   "field-orin_tensorrt_fp16": 0.6621024353080115,
+   "field-orin_tensorrt_fp32": 0.6622701618566788,
+   "field-orin_tensorrt_int8": 0.6453735271852655
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6676312402466619,
+   "bench-5090_tensorrt_fp32": 0.6678615159263493,
+   "bench-thor_tensorrt_fp16": 0.6679212865911022,
+   "bench-thor_tensorrt_fp32": 0.6676231500545273,
+   "bench-thor_tensorrt_int8": 0.6490013138215703,
+   "field-orin_tensorrt_fp16": 0.6683666330071167,
+   "field-orin_tensorrt_fp32": 0.6679563743423632,
+   "field-orin_tensorrt_int8": 0.6493326359461044
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6795145946044735,
+   "bench-5090_tensorrt_fp32": 0.6797432939612174,
+   "bench-thor_tensorrt_fp16": 0.6806135508694545,
+   "bench-thor_tensorrt_fp32": 0.679591334860354,
+   "bench-thor_tensorrt_int8": 0.6594752832834643,
+   "field-orin_tensorrt_fp16": 0.6808646014705332,
+   "field-orin_tensorrt_fp32": 0.6797653779691257,
+   "field-orin_tensorrt_int8": 0.660216042158957
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6703424318376952,
+   "bench-5090_tensorrt_fp32": 0.6703496543713107,
+   "bench-thor_tensorrt_fp16": 0.6716848452335359,
+   "bench-thor_tensorrt_fp32": 0.670482436640927,
+   "bench-thor_tensorrt_int8": 0.6555849710803802,
+   "field-orin_tensorrt_fp16": 0.671775505533874,
+   "field-orin_tensorrt_fp32": 0.6703899230728667,
+   "field-orin_tensorrt_int8": 0.6506580075208551
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6554007827459847,
+   "bench-5090_tensorrt_fp32": 0.6552740646450356,
+   "bench-thor_tensorrt_fp16": 0.655338223439419,
+   "bench-thor_tensorrt_fp32": 0.6556677386568565,
+   "bench-thor_tensorrt_int8": 0.6452363153047319,
+   "field-orin_tensorrt_fp16": 0.6555186157463626,
+   "field-orin_tensorrt_fp32": 0.6554249103928872,
+   "field-orin_tensorrt_int8": 0.6423853680987749
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6676074587853461,
+   "bench-5090_tensorrt_fp32": 0.6677711486377681,
+   "bench-thor_tensorrt_fp16": 0.6680892189466118,
+   "bench-thor_tensorrt_fp32": 0.6675915607839077,
+   "bench-thor_tensorrt_int8": 0.651588943772917,
+   "field-orin_tensorrt_fp16": 0.6684589628243133,
+   "field-orin_tensorrt_fp32": 0.6677859127979234,
+   "field-orin_tensorrt_int8": 0.6509535139261701
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6565057172696389,
+   "bench-5090_tensorrt_fp32": 0.6568748036918829,
+   "bench-thor_tensorrt_fp16": 0.6579397828081494,
+   "bench-thor_tensorrt_fp32": 0.6564602996249054,
+   "bench-thor_tensorrt_int8": 0.6499005881769594,
+   "field-orin_tensorrt_fp16": 0.6581665351569332,
+   "field-orin_tensorrt_fp32": 0.6568602138092439,
+   "field-orin_tensorrt_int8": 0.6443184629746614
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6663125698078143,
+   "bench-5090_tensorrt_fp32": 0.6664892952070629,
+   "bench-thor_tensorrt_fp16": 0.6674124901770332,
+   "bench-thor_tensorrt_fp32": 0.6663094549131934,
+   "bench-thor_tensorrt_int8": 0.6530041406303354,
+   "field-orin_tensorrt_fp16": 0.6674305540871286,
+   "field-orin_tensorrt_fp32": 0.6665383460984576,
+   "field-orin_tensorrt_int8": 0.6545822545751998
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6620852570946729,
+   "bench-5090_tensorrt_fp32": 0.6619792577548239,
+   "bench-thor_tensorrt_fp16": 0.6622395159408542,
+   "bench-thor_tensorrt_fp32": 0.6621346867443194,
+   "bench-thor_tensorrt_int8": 0.6383226761621033,
+   "field-orin_tensorrt_fp16": 0.6622381833626668,
+   "field-orin_tensorrt_fp32": 0.6620635745620975,
+   "field-orin_tensorrt_int8": 0.6388540082015933
+  },
+  {
+   "bench-5090_cuda_fp32": 0.672778814604819,
+   "bench-5090_tensorrt_fp32": 0.6728178617375427,
+   "bench-thor_tensorrt_fp16": 0.6727115117711701,
+   "bench-thor_tensorrt_fp32": 0.6729224074511942,
+   "bench-thor_tensorrt_int8": 0.65445618960652,
+   "field-orin_tensorrt_fp16": 0.6727525587474542,
+   "field-orin_tensorrt_fp32": 0.6728102157134852,
+   "field-orin_tensorrt_int8": 0.6523040670744938
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6672296323990359,
+   "bench-5090_tensorrt_fp32": 0.6671540975421674,
+   "bench-thor_tensorrt_fp16": 0.6683777322482786,
+   "bench-thor_tensorrt_fp32": 0.6673018490932576,
+   "bench-thor_tensorrt_int8": 0.6514111678236589,
+   "field-orin_tensorrt_fp16": 0.6685364282867673,
+   "field-orin_tensorrt_fp32": 0.6672487637144945,
+   "field-orin_tensorrt_int8": 0.646361870627222
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6568228261696292,
+   "bench-5090_tensorrt_fp32": 0.6568986386393832,
+   "bench-thor_tensorrt_fp16": 0.6582636501833794,
+   "bench-thor_tensorrt_fp32": 0.656764848813634,
+   "bench-thor_tensorrt_int8": 0.6321154475657585,
+   "field-orin_tensorrt_fp16": 0.6583624902055545,
+   "field-orin_tensorrt_fp32": 0.6568909329535243,
+   "field-orin_tensorrt_int8": 0.6310432061138496
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6746067115279476,
+   "bench-5090_tensorrt_fp32": 0.6744817494861785,
+   "bench-thor_tensorrt_fp16": 0.6751358672400979,
+   "bench-thor_tensorrt_fp32": 0.6748429906383102,
+   "bench-thor_tensorrt_int8": 0.6664120832171219,
+   "field-orin_tensorrt_fp16": 0.6751006298798345,
+   "field-orin_tensorrt_fp32": 0.6746475015889722,
+   "field-orin_tensorrt_int8": 0.6624701254344882
+  },
+  {
+   "bench-5090_cuda_fp32": 0.669033093805744,
+   "bench-5090_tensorrt_fp32": 0.6690842642653312,
+   "bench-thor_tensorrt_fp16": 0.6697385152240722,
+   "bench-thor_tensorrt_fp32": 0.6690964310553382,
+   "bench-thor_tensorrt_int8": 0.6530500760678889,
+   "field-orin_tensorrt_fp16": 0.6699544808285696,
+   "field-orin_tensorrt_fp32": 0.6691085910659722,
+   "field-orin_tensorrt_int8": 0.6483661807238125
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6802127258189606,
+   "bench-5090_tensorrt_fp32": 0.680270286218557,
+   "bench-thor_tensorrt_fp16": 0.6809604639868461,
+   "bench-thor_tensorrt_fp32": 0.6802512454024673,
+   "bench-thor_tensorrt_int8": 0.6581518205483923,
+   "field-orin_tensorrt_fp16": 0.6812432506477737,
+   "field-orin_tensorrt_fp32": 0.680247566526434,
+   "field-orin_tensorrt_int8": 0.657772462713802
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6649763353338883,
+   "bench-5090_tensorrt_fp32": 0.6657965809853058,
+   "bench-thor_tensorrt_fp16": 0.6688382730108593,
+   "bench-thor_tensorrt_fp32": 0.664925943311222,
+   "bench-thor_tensorrt_int8": 0.6505720989845757,
+   "field-orin_tensorrt_fp16": 0.6690364683956948,
+   "field-orin_tensorrt_fp32": 0.6658022852171971,
+   "field-orin_tensorrt_int8": 0.6520764604640614
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6862705007440271,
+   "bench-5090_tensorrt_fp32": 0.6861856522888578,
+   "bench-thor_tensorrt_fp16": 0.6860489134457667,
+   "bench-thor_tensorrt_fp32": 0.6862299785405592,
+   "bench-thor_tensorrt_int8": 0.667705420004848,
+   "field-orin_tensorrt_fp16": 0.6863684834983065,
+   "field-orin_tensorrt_fp32": 0.6862387616246862,
+   "field-orin_tensorrt_int8": 0.6665930446369999
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6731625736193969,
+   "bench-5090_tensorrt_fp32": 0.6731873511358255,
+   "bench-thor_tensorrt_fp16": 0.6739045174871403,
+   "bench-thor_tensorrt_fp32": 0.673207175002208,
+   "bench-thor_tensorrt_int8": 0.6563960725234197,
+   "field-orin_tensorrt_fp16": 0.6741074586966077,
+   "field-orin_tensorrt_fp32": 0.6731849697594463,
+   "field-orin_tensorrt_int8": 0.6540136124033262
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6467846556173278,
+   "bench-5090_tensorrt_fp32": 0.6466181827488121,
+   "bench-thor_tensorrt_fp16": 0.6480153184130063,
+   "bench-thor_tensorrt_fp32": 0.6467476349671778,
+   "bench-thor_tensorrt_int8": 0.6366713444913511,
+   "field-orin_tensorrt_fp16": 0.6486016090348938,
+   "field-orin_tensorrt_fp32": 0.6468071837549001,
+   "field-orin_tensorrt_int8": 0.6344085005011473
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6613489209673842,
+   "bench-5090_tensorrt_fp32": 0.6613810173598395,
+   "bench-thor_tensorrt_fp16": 0.6629085980277352,
+   "bench-thor_tensorrt_fp32": 0.6611822441991317,
+   "bench-thor_tensorrt_int8": 0.6368894380888186,
+   "field-orin_tensorrt_fp16": 0.6628652219297304,
+   "field-orin_tensorrt_fp32": 0.6615885170756258,
+   "field-orin_tensorrt_int8": 0.6409138308156177
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6728655747543344,
+   "bench-5090_tensorrt_fp32": 0.6727510271814224,
+   "bench-thor_tensorrt_fp16": 0.676905216997376,
+   "bench-thor_tensorrt_fp32": 0.6729432062879239,
+   "bench-thor_tensorrt_int8": 0.6532754889496892,
+   "field-orin_tensorrt_fp16": 0.6769521975503098,
+   "field-orin_tensorrt_fp32": 0.6729202889933658,
+   "field-orin_tensorrt_int8": 0.6543349492168838
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6706550270423076,
+   "bench-5090_tensorrt_fp32": 0.6707602184436975,
+   "bench-thor_tensorrt_fp16": 0.6731458487112757,
+   "bench-thor_tensorrt_fp32": 0.6707882535597837,
+   "bench-thor_tensorrt_int8": 0.6603331221795438,
+   "field-orin_tensorrt_fp16": 0.6730336477213569,
+   "field-orin_tensorrt_fp32": 0.6708824924962219,
+   "field-orin_tensorrt_int8": 0.6608807336281165
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6654957470639731,
+   "bench-5090_tensorrt_fp32": 0.6655245707441473,
+   "bench-thor_tensorrt_fp16": 0.667245340411494,
+   "bench-thor_tensorrt_fp32": 0.6657012567090784,
+   "bench-thor_tensorrt_int8": 0.6442787054873497,
+   "field-orin_tensorrt_fp16": 0.6672117177113138,
+   "field-orin_tensorrt_fp32": 0.6655560709949646,
+   "field-orin_tensorrt_int8": 0.6443803900591552
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6716387605008,
+   "bench-5090_tensorrt_fp32": 0.6718183291944915,
+   "bench-thor_tensorrt_fp16": 0.6721937836960055,
+   "bench-thor_tensorrt_fp32": 0.671592606598554,
+   "bench-thor_tensorrt_int8": 0.6517859414588266,
+   "field-orin_tensorrt_fp16": 0.6722164975479951,
+   "field-orin_tensorrt_fp32": 0.6717912492017568,
+   "field-orin_tensorrt_int8": 0.6529765244207019
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6702304774458229,
+   "bench-5090_tensorrt_fp32": 0.6702441492296802,
+   "bench-thor_tensorrt_fp16": 0.6699324322367584,
+   "bench-thor_tensorrt_fp32": 0.670222257211234,
+   "bench-thor_tensorrt_int8": 0.6441047980246434,
+   "field-orin_tensorrt_fp16": 0.6700235539987687,
+   "field-orin_tensorrt_fp32": 0.6703009071438634,
+   "field-orin_tensorrt_int8": 0.6477015758957555
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6710973747405616,
+   "bench-5090_tensorrt_fp32": 0.6710700186730664,
+   "bench-thor_tensorrt_fp16": 0.6720331017254956,
+   "bench-thor_tensorrt_fp32": 0.6712916402135098,
+   "bench-thor_tensorrt_int8": 0.6639694544183374,
+   "field-orin_tensorrt_fp16": 0.6724517037815604,
+   "field-orin_tensorrt_fp32": 0.6710854092122578,
+   "field-orin_tensorrt_int8": 0.6561621115855881
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6542550823935392,
+   "bench-5090_tensorrt_fp32": 0.6543895902253205,
+   "bench-thor_tensorrt_fp16": 0.655889762248462,
+   "bench-thor_tensorrt_fp32": 0.6542824245428771,
+   "bench-thor_tensorrt_int8": 0.6471856010750814,
+   "field-orin_tensorrt_fp16": 0.6560906545885337,
+   "field-orin_tensorrt_fp32": 0.6543451750284905,
+   "field-orin_tensorrt_int8": 0.6485209743485411
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6266179506280629,
+   "bench-5090_tensorrt_fp32": 0.6266053690554334,
+   "bench-thor_tensorrt_fp16": 0.6272485756053702,
+   "bench-thor_tensorrt_fp32": 0.6270492610374301,
+   "bench-thor_tensorrt_int8": 0.6133474575846826,
+   "field-orin_tensorrt_fp16": 0.6277376826485187,
+   "field-orin_tensorrt_fp32": 0.6266502830907527,
+   "field-orin_tensorrt_int8": 0.6147220063194934
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6301575684205817,
+   "bench-5090_tensorrt_fp32": 0.6300664251299926,
+   "bench-thor_tensorrt_fp16": 0.631228085733702,
+   "bench-thor_tensorrt_fp32": 0.6301564497345229,
+   "bench-thor_tensorrt_int8": 0.6112210505949085,
+   "field-orin_tensorrt_fp16": 0.631281172840903,
+   "field-orin_tensorrt_fp32": 0.6302027809261027,
+   "field-orin_tensorrt_int8": 0.6200595036401655
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6677942242139546,
+   "bench-5090_tensorrt_fp32": 0.6678253350367132,
+   "bench-thor_tensorrt_fp16": 0.6676154220996813,
+   "bench-thor_tensorrt_fp32": 0.6677435870319802,
+   "bench-thor_tensorrt_int8": 0.6545499488559546,
+   "field-orin_tensorrt_fp16": 0.6680187043626284,
+   "field-orin_tensorrt_fp32": 0.6678515354079367,
+   "field-orin_tensorrt_int8": 0.6500860789581014
+  },
+  {
+   "bench-5090_cuda_fp32": 0.684437582526442,
+   "bench-5090_tensorrt_fp32": 0.6844558188532347,
+   "bench-thor_tensorrt_fp16": 0.6842400569245275,
+   "bench-thor_tensorrt_fp32": 0.6844017884449394,
+   "bench-thor_tensorrt_int8": 0.6668231594650701,
+   "field-orin_tensorrt_fp16": 0.684212560996494,
+   "field-orin_tensorrt_fp32": 0.6845248909211159,
+   "field-orin_tensorrt_int8": 0.6709987463495835
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6609592790040065,
+   "bench-5090_tensorrt_fp32": 0.6609963575321117,
+   "bench-thor_tensorrt_fp16": 0.6619950823610177,
+   "bench-thor_tensorrt_fp32": 0.6609434148464023,
+   "bench-thor_tensorrt_int8": 0.6437716675903732,
+   "field-orin_tensorrt_fp16": 0.6618784975394175,
+   "field-orin_tensorrt_fp32": 0.6610371045458299,
+   "field-orin_tensorrt_int8": 0.644650085796149
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6552286003584344,
+   "bench-5090_tensorrt_fp32": 0.655507802629411,
+   "bench-thor_tensorrt_fp16": 0.6565384411146241,
+   "bench-thor_tensorrt_fp32": 0.6555788448765159,
+   "bench-thor_tensorrt_int8": 0.6461774474585721,
+   "field-orin_tensorrt_fp16": 0.6566632044473456,
+   "field-orin_tensorrt_fp32": 0.655532266453848,
+   "field-orin_tensorrt_int8": 0.6429810066409212
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6720639994877142,
+   "bench-5090_tensorrt_fp32": 0.6720707837390735,
+   "bench-thor_tensorrt_fp16": 0.6739768836420924,
+   "bench-thor_tensorrt_fp32": 0.672362779415085,
+   "bench-thor_tensorrt_int8": 0.6531163420388214,
+   "field-orin_tensorrt_fp16": 0.6739051625041825,
+   "field-orin_tensorrt_fp32": 0.6721152944790101,
+   "field-orin_tensorrt_int8": 0.6534513631060023
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6514215003519354,
+   "bench-5090_tensorrt_fp32": 0.6514424441285368,
+   "bench-thor_tensorrt_fp16": 0.6521356847526342,
+   "bench-thor_tensorrt_fp32": 0.6514435959607178,
+   "bench-thor_tensorrt_int8": 0.6363865411238488,
+   "field-orin_tensorrt_fp16": 0.6528569275487763,
+   "field-orin_tensorrt_fp32": 0.6514698706562058,
+   "field-orin_tensorrt_int8": 0.6399204327648453
+  },
+  {
+   "bench-5090_cuda_fp32": 0.676170282747911,
+   "bench-5090_tensorrt_fp32": 0.6761398176889142,
+   "bench-thor_tensorrt_fp16": 0.6760629583235086,
+   "bench-thor_tensorrt_fp32": 0.6761109373920108,
+   "bench-thor_tensorrt_int8": 0.666644691166688,
+   "field-orin_tensorrt_fp16": 0.6763696518481935,
+   "field-orin_tensorrt_fp32": 0.6762094769383641,
+   "field-orin_tensorrt_int8": 0.6632149400907494
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6591800166945792,
+   "bench-5090_tensorrt_fp32": 0.6590683760371971,
+   "bench-thor_tensorrt_fp16": 0.6596769950321807,
+   "bench-thor_tensorrt_fp32": 0.6592536408515445,
+   "bench-thor_tensorrt_int8": 0.6471523528247313,
+   "field-orin_tensorrt_fp16": 0.6598363533070877,
+   "field-orin_tensorrt_fp32": 0.6592176672788592,
+   "field-orin_tensorrt_int8": 0.6468494884688296
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6480435469518276,
+   "bench-5090_tensorrt_fp32": 0.6480356836847996,
+   "bench-thor_tensorrt_fp16": 0.6503866190981684,
+   "bench-thor_tensorrt_fp32": 0.6481511749393495,
+   "bench-thor_tensorrt_int8": 0.6249365880106101,
+   "field-orin_tensorrt_fp16": 0.6502526062248828,
+   "field-orin_tensorrt_fp32": 0.6480648487243118,
+   "field-orin_tensorrt_int8": 0.6262343494788865
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6629890082453992,
+   "bench-5090_tensorrt_fp32": 0.6631277920725964,
+   "bench-thor_tensorrt_fp16": 0.6626945857535166,
+   "bench-thor_tensorrt_fp32": 0.6632084917030595,
+   "bench-thor_tensorrt_int8": 0.638782344409489,
+   "field-orin_tensorrt_fp16": 0.6629778013006555,
+   "field-orin_tensorrt_fp32": 0.6632049449348891,
+   "field-orin_tensorrt_int8": 0.6461153433517209
+  },
+  {
+   "bench-5090_cuda_fp32": 0.6450997429477169,
+   "bench-5090_tensorrt_fp32": 0.6451083129155868,
+   "bench-thor_tensorrt_fp16": 0.6458392793793113,
+   "bench-thor_tensorrt_fp32": 0.6452332283325068,
+   "bench-thor_tensorrt_int8": 0.631222242843029,
+   "field-orin_tensorrt_fp16": 0.6460575561001936,
+   "field-orin_tensorrt_fp32": 0.6451275468259001,
+   "field-orin_tensorrt_int8": 0.6303601871411273
+  }
+ ],
+ "images_per_resample": 500,
+ "inputs_sha256": {
+  "bench-5090_cuda_fp32/predictions.json": "f647bcf98b8f34a6a4684791e2efc88eab7e87d7a5970ee92c28a7380c519a2c",
+  "bench-5090_tensorrt_fp32/predictions.json": "39b3b5f93def66f84d8a57275fce07c52216f681ffe90f8b64d60f3ae57d23b9",
+  "bench-thor_tensorrt_fp16/predictions.json": "265a34b8afe5568771ff7547c53be9643accf92fd287dedd788614b466f223d8",
+  "bench-thor_tensorrt_fp32/predictions.json": "68b28051c0741e426e711a5a5a8c866d2d5c79f8474f0e05575f5d61fe0194e4",
+  "bench-thor_tensorrt_int8/predictions.json": "2ec200decd9d1c7107ac882df53f59f5b506af2d28d8536bbdbdb0d1003d9241",
+  "field-orin_tensorrt_fp16/predictions.json": "bb24990bbf2c4d0bb960de43060bf032c2386e4c7540ff1239d32cd7f084352c",
+  "field-orin_tensorrt_fp32/predictions.json": "f837774493f30ce52bb7d8967e3619d9229edc94a67805c56780dd9c9ece9d80",
+  "field-orin_tensorrt_int8/predictions.json": "bcc4ee72aecd232f1ed4cd56f1fddf5422c9e91eaef16deea14ba3d5baa304cb",
+  "truth.json": "6ec360f41b57ed65ce7f3422acc6f37023a7df74b9d0bdde27b4608f793f0b19"
+ },
+ "last_segment_seconds": 847.1446583401412,
+ "metric": "mean_ap_at_declared_iou, IoU 0.5, bench2field.accuracy.evaluate",
+ "resamples": 200,
+ "schema": "bootstrap-ap-1",
+ "script_sha256": "3ce93b10752a24b4b74dbefa8e9fd391a89932d09f3c11bbdbedd3ea9505e617",
+ "seed": 1,
+ "variants": [
+  "bench-5090_cuda_fp32",
+  "bench-5090_tensorrt_fp32",
+  "bench-thor_tensorrt_fp16",
+  "bench-thor_tensorrt_fp32",
+  "bench-thor_tensorrt_int8",
+  "field-orin_tensorrt_fp16",
+  "field-orin_tensorrt_fp32",
+  "field-orin_tensorrt_int8"
+ ]
+}

@@ -1,0 +1,5 @@
+{"utc": "2026-11-28T22:24:38.381Z", "event": "submit", "array_job": 13, "tasks": "0-7"}
+{"utc": "2026-11-28T22:28:53.738Z", "event": "requeue_task2", "checkpointed": 60}
+{"utc": "2026-11-28T22:29:03.037Z", "event": "kill9_task5", "checkpointed": 60, "pid": 746078}
+{"utc": "2026-11-28T22:29:04.056Z", "event": "resubmit_task5", "array_job": 21}
+{"utc": "2026-11-28T22:40:26.210Z", "event": "all_finished"}
