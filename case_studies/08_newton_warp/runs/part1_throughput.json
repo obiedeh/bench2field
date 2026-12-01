@@ -1,0 +1,152 @@
+[
+  {
+    "backend": "newton_mjwarp",
+    "status": "completed",
+    "num_envs": 8192,
+    "seed": 42,
+    "iterations": 10,
+    "total_fps": {
+      "mean": 358999.2,
+      "std": 78070.05789360676,
+      "peak": 384512.0
+    },
+    "collection_fps": {
+      "mean": 535741.8988877173,
+      "std": 131468.2670208926,
+      "peak": 578751.2515927992
+    },
+    "vram_gb": {
+      "mean": 6.99,
+      "std": 1.59,
+      "peak": 7.79
+    },
+    "gpu_util_pct": {
+      "mean": 64.33,
+      "std": 36.56,
+      "peak": null
+    },
+    "gpu": "NVIDIA GeForce RTX 5090",
+    "versions": {
+      "isaaclab_release": "3.0.0",
+      "isaacsim": null,
+      "newton": "1.6.1",
+      "warp": "1.17.0",
+      "mjwarp": "3.12.0",
+      "ovphysx": "0.6.4.72118723",
+      "torch": "2.11.0+cu130",
+      "rsl_rl": "5.5.1"
+    },
+    "physics_backend_reported": "newton_mjwarp",
+    "gpu_quiet_check": "quiet_confirmed_utc 2026-11-29T04:26:10Z after_polls 30 (30 consecutive empty polls at 10 s)",
+    "other_gpu_processes_during_run": [],
+    "reference": {
+      "total_fps_mean": 318650.6,
+      "total_fps_std": 102751.21,
+      "total_fps_peak": 352210.0,
+      "collection_fps_mean": 455387.42,
+      "vram_mean_gb": 5.41,
+      "vram_peak_gb": 7.46,
+      "gpu_util_mean_pct": 41.33
+    }
+  },
+  {
+    "backend": "ovphysx",
+    "status": "completed",
+    "num_envs": 8192,
+    "seed": 42,
+    "iterations": 10,
+    "total_fps": {
+      "mean": 159380.1,
+      "std": 12573.066915258009,
+      "peak": 167219.0
+    },
+    "collection_fps": {
+      "mean": 186066.10844344168,
+      "std": 14960.400210987289,
+      "peak": 196061.55425614017
+    },
+    "vram_gb": {
+      "mean": 11.61,
+      "std": 1.2,
+      "peak": 12.04
+    },
+    "gpu_util_pct": {
+      "mean": 45.59,
+      "std": 20.87,
+      "peak": null
+    },
+    "gpu": "NVIDIA GeForce RTX 5090",
+    "versions": {
+      "isaaclab_release": "3.0.0",
+      "isaacsim": null,
+      "newton": "1.6.1",
+      "warp": "1.17.0",
+      "mjwarp": "3.12.0",
+      "ovphysx": "0.6.4.72118723",
+      "torch": "2.11.0+cu130",
+      "rsl_rl": "5.5.1"
+    },
+    "physics_backend_reported": "ovphysx",
+    "gpu_quiet_check": "quiet_confirmed_utc 2026-11-29T04:37:24Z after_polls 30 (30 consecutive empty polls at 10 s)",
+    "other_gpu_processes_during_run": [],
+    "reference": {
+      "total_fps_mean": 157655.6,
+      "total_fps_std": 17322.4,
+      "total_fps_peak": 165299.0,
+      "collection_fps_mean": 183379.66,
+      "vram_mean_gb": 11.11,
+      "vram_peak_gb": 11.71,
+      "gpu_util_mean_pct": 49.83
+    }
+  },
+  {
+    "backend": "isaacsim_physx",
+    "status": "completed",
+    "num_envs": 8192,
+    "seed": 42,
+    "iterations": 10,
+    "total_fps": {
+      "mean": 193944.0,
+      "std": 20748.28841669168,
+      "peak": 209596.0
+    },
+    "collection_fps": {
+      "mean": 236238.72786736983,
+      "std": 27044.17399706383,
+      "peak": 258093.4449831343
+    },
+    "vram_gb": {
+      "mean": 11.46,
+      "std": 1.31,
+      "peak": 11.98
+    },
+    "gpu_util_pct": {
+      "mean": 62.14,
+      "std": 15.39,
+      "peak": null
+    },
+    "gpu": "NVIDIA GeForce RTX 5090",
+    "versions": {
+      "isaaclab_release": "3.0.0",
+      "isaacsim": "6.2.0-rc.14+release.52805.02189a84.gl",
+      "newton": "1.6.1",
+      "warp": "1.17.0",
+      "mjwarp": "3.12.0",
+      "ovphysx": "0.6.4.72118723",
+      "torch": "2.11.0+cu130",
+      "rsl_rl": "5.5.1"
+    },
+    "physics_backend_reported": "physx",
+    "gpu_quiet_check": "quiet_confirmed_utc 2026-11-29T04:49:34Z after_polls 30 (30 consecutive empty polls at 10 s)",
+    "other_gpu_processes_during_run": [],
+    "reference": {
+      "total_fps_mean": 164777.2,
+      "total_fps_std": 20521.16,
+      "total_fps_peak": 174990.0,
+      "collection_fps_mean": 194789.44,
+      "vram_mean_gb": 14.74,
+      "vram_peak_gb": 15.37,
+      "gpu_util_mean_pct": 50.41
+    }
+  }
+]

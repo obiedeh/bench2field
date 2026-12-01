@@ -1,0 +1,65 @@
+{
+  "default_on": {
+    "case_study": "08_newton_warp",
+    "part": 3,
+    "machine": "rtx-5090-workstation",
+    "device": "NVIDIA GeForce RTX 5090",
+    "utc": "2026-11-29T05:01:36Z",
+    "versions": {
+      "newton": "1.6.1",
+      "warp": "1.17.0",
+      "python": "3.12.3"
+    },
+    "scene": "newton.examples.mpm.example_mpm_granular",
+    "example_args": [],
+    "grid_type": "sparse",
+    "substeps_per_step": 1,
+    "particle_count": 226981,
+    "graph_requested": "on",
+    "graph_used": false,
+    "warmup_steps": 100,
+    "timed_steps": 1000,
+    "build_s": 5.125101440120488,
+    "timed_wall_s": 12.395106625976041,
+    "steps_per_s": 80.67699860720286,
+    "substeps_per_s": 80.67699860720286,
+    "warp_mempool_peak_bytes": 351208104,
+    "gpu_quiet_check": "quiet_confirmed_utc 2026-11-29T05:01:00Z after_polls 30 (30 consecutive empty polls at 10 s)"
+  },
+  "fixed2_on": {
+    "status": "not established",
+    "gpu_quiet_check": "quiet_confirmed_utc 2026-11-29T05:06:38Z after_polls 30 (30 consecutive empty polls at 10 s)"
+  },
+  "fixed2_off": {
+    "case_study": "08_newton_warp",
+    "part": 3,
+    "machine": "rtx-5090-workstation",
+    "device": "NVIDIA GeForce RTX 5090",
+    "utc": "2026-11-29T05:16:48Z",
+    "versions": {
+      "newton": "1.6.1",
+      "warp": "1.17.0",
+      "python": "3.12.3"
+    },
+    "scene": "newton.examples.mpm.example_mpm_granular",
+    "example_args": [
+      "--grid-type",
+      "fixed",
+      "--substeps",
+      "2"
+    ],
+    "grid_type": "fixed",
+    "substeps_per_step": 2,
+    "particle_count": 226981,
+    "graph_requested": "off",
+    "graph_used": false,
+    "warmup_steps": 100,
+    "timed_steps": 1000,
+    "build_s": 0.5547226569615304,
+    "timed_wall_s": 272.8768974139821,
+    "steps_per_s": 3.6646561488966873,
+    "substeps_per_s": 7.329312297793375,
+    "warp_mempool_peak_bytes": 262931376,
+    "gpu_quiet_check": "quiet_confirmed_utc 2026-11-29T05:11:43Z after_polls 30 (30 consecutive empty polls at 10 s)"
+  }
+}

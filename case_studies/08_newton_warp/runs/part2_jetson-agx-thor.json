@@ -1,0 +1,84 @@
+{
+  "case_study": "08_newton_warp",
+  "part": 2,
+  "machine": "jetson-agx-thor",
+  "gpu": "NVIDIA Thor",
+  "utc": "2026-11-29T04:02:35Z",
+  "versions": {
+    "warp": "1.17.0",
+    "torch": "2.14.1+cu130",
+    "python": "3.12.3"
+  },
+  "protocol": {
+    "warmup": 50,
+    "timed": 1000,
+    "dtype": "float32",
+    "tips_per_env": 4,
+    "timer": "CUDA events around each launch"
+  },
+  "sizes": [
+    {
+      "num_envs": 4096,
+      "match": {
+        "reward_max_abs_diff": 5.960464477539063e-08,
+        "contacts_identical": true,
+        "contacts_mismatched_envs": 0,
+        "mean_contacts": 0.6064453125,
+        "pass": true
+      },
+      "warp": {
+        "median_ms": 0.023455999791622162,
+        "p95_ms": 0.02550400048494339,
+        "mean_ms": 0.022900672025047242
+      },
+      "torch_eager": {
+        "median_ms": 0.3500159978866577,
+        "p95_ms": 0.36790400743484497,
+        "mean_ms": 0.3520690559223294
+      },
+      "speedup_eager_over_warp_median": 14.922237423095211
+    },
+    {
+      "num_envs": 65536,
+      "match": {
+        "reward_max_abs_diff": 1.1920928955078125e-07,
+        "contacts_identical": true,
+        "contacts_mismatched_envs": 0,
+        "mean_contacts": 0.6151123046875,
+        "pass": true
+      },
+      "warp": {
+        "median_ms": 0.023455999791622162,
+        "p95_ms": 0.02550400048494339,
+        "mean_ms": 0.023578751971013844
+      },
+      "torch_eager": {
+        "median_ms": 0.35339200496673584,
+        "p95_ms": 0.369667212665081,
+        "mean_ms": 0.35525839982926843
+      },
+      "speedup_eager_over_warp_median": 15.066166784881954
+    },
+    {
+      "num_envs": 1048576,
+      "match": {
+        "reward_max_abs_diff": 1.7881393432617188e-07,
+        "contacts_identical": true,
+        "contacts_mismatched_envs": 0,
+        "mean_contacts": 0.6138391494750977,
+        "pass": true
+      },
+      "warp": {
+        "median_ms": 0.6307520270347595,
+        "p95_ms": 0.7147456109523773,
+        "mean_ms": 0.6143985942900181
+      },
+      "torch_eager": {
+        "median_ms": 4.4859678745269775,
+        "p95_ms": 4.562046408653259,
+        "mean_ms": 4.486809567451477
+      },
+      "speedup_eager_over_warp_median": 7.112094265659434
+    }
+  ]
+}

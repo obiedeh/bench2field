@@ -1,0 +1,254 @@
+[
+  {
+    "trained_on": "newton_mjwarp",
+    "played_on": "newton_mjwarp",
+    "task": "Isaac-Lift-Franka",
+    "played_on_presets": [
+      "presets=newton_mjwarp"
+    ],
+    "physics_cfg": "NewtonCfg",
+    "num_envs": 1024,
+    "seed": 7,
+    "steps_run": 360,
+    "rollout_wall_s": 3.9149307990446687,
+    "episodes_counted": 100,
+    "successes": 100,
+    "success_rate": 1.0,
+    "wilson95": [
+      0.9630065012310038,
+      1.0
+    ],
+    "all_envs_first_episodes": 1024,
+    "all_envs_successes": 883,
+    "all_envs_success_rate": 0.8623046875,
+    "all_envs_wilson95": [
+      0.8398414782941931,
+      0.8820597386576837
+    ],
+    "gpu_quiet_check": "quiet_confirmed_utc 2026-11-29T22:43:38Z after_polls 30 (30 consecutive empty polls at 10 s)"
+  },
+  {
+    "trained_on": "newton_mjwarp",
+    "played_on": "ovphysx",
+    "task": "Isaac-Lift-Franka",
+    "played_on_presets": [
+      "presets=ovphysx"
+    ],
+    "physics_cfg": "OvPhysxCfg",
+    "num_envs": 1024,
+    "seed": 7,
+    "steps_run": 360,
+    "rollout_wall_s": 9.884973299922422,
+    "episodes_counted": 100,
+    "successes": 54,
+    "success_rate": 0.54,
+    "wilson95": [
+      0.4426486024827802,
+      0.6343919176157
+    ],
+    "all_envs_first_episodes": 1024,
+    "all_envs_successes": 510,
+    "all_envs_success_rate": 0.498046875,
+    "all_envs_wilson95": [
+      0.46748725097582583,
+      0.5286210982589351
+    ],
+    "gpu_quiet_check": "quiet_confirmed_utc 2026-11-29T22:48:53Z after_polls 30 (30 consecutive empty polls at 10 s)"
+  },
+  {
+    "trained_on": "newton_mjwarp",
+    "played_on": "isaacsim_physx",
+    "task": "Isaac-Lift-Franka",
+    "played_on_presets": [
+      "presets=isaacsim_physx"
+    ],
+    "physics_cfg": "PhysxCfg",
+    "num_envs": 1024,
+    "seed": 7,
+    "steps_run": 360,
+    "rollout_wall_s": 8.9280012070667,
+    "episodes_counted": 100,
+    "successes": 57,
+    "success_rate": 0.57,
+    "wilson95": [
+      0.4721538947286719,
+      0.6626670154436687
+    ],
+    "all_envs_first_episodes": 1024,
+    "all_envs_successes": 543,
+    "all_envs_success_rate": 0.5302734375,
+    "all_envs_wilson95": [
+      0.49964900754559916,
+      0.5606715793156088
+    ],
+    "gpu_quiet_check": "quiet_confirmed_utc 2026-11-29T22:54:29Z after_polls 30 (30 consecutive empty polls at 10 s)"
+  },
+  {
+    "trained_on": "ovphysx",
+    "played_on": "newton_mjwarp",
+    "task": "Isaac-Lift-Franka",
+    "played_on_presets": [
+      "presets=newton_mjwarp"
+    ],
+    "physics_cfg": "NewtonCfg",
+    "num_envs": 1024,
+    "seed": 7,
+    "steps_run": 360,
+    "rollout_wall_s": 3.8546189148910344,
+    "episodes_counted": 100,
+    "successes": 86,
+    "success_rate": 0.86,
+    "wilson95": [
+      0.7786281171512964,
+      0.9147365637350263
+    ],
+    "all_envs_first_episodes": 1024,
+    "all_envs_successes": 568,
+    "all_envs_success_rate": 0.5546875,
+    "all_envs_wilson95": [
+      0.5240986531641977,
+      0.5848675682625007
+    ],
+    "gpu_quiet_check": "quiet_confirmed_utc 2026-11-29T22:59:53Z after_polls 30 (30 consecutive empty polls at 10 s)"
+  },
+  {
+    "trained_on": "ovphysx",
+    "played_on": "ovphysx",
+    "task": "Isaac-Lift-Franka",
+    "played_on_presets": [
+      "presets=ovphysx"
+    ],
+    "physics_cfg": "OvPhysxCfg",
+    "num_envs": 1024,
+    "seed": 7,
+    "steps_run": 360,
+    "rollout_wall_s": 8.828308057971299,
+    "episodes_counted": 100,
+    "successes": 100,
+    "success_rate": 1.0,
+    "wilson95": [
+      0.9630065012310038,
+      1.0
+    ],
+    "all_envs_first_episodes": 1024,
+    "all_envs_successes": 1015,
+    "all_envs_success_rate": 0.9912109375,
+    "all_envs_wilson95": [
+      0.9833809255968994,
+      0.9953692418607666
+    ],
+    "gpu_quiet_check": "quiet_confirmed_utc 2026-11-29T23:05:08Z after_polls 30 (30 consecutive empty polls at 10 s)"
+  },
+  {
+    "trained_on": "ovphysx",
+    "played_on": "isaacsim_physx",
+    "task": "Isaac-Lift-Franka",
+    "played_on_presets": [
+      "presets=isaacsim_physx"
+    ],
+    "physics_cfg": "PhysxCfg",
+    "num_envs": 1024,
+    "seed": 7,
+    "steps_run": 360,
+    "rollout_wall_s": 8.391994583886117,
+    "episodes_counted": 100,
+    "successes": 100,
+    "success_rate": 1.0,
+    "wilson95": [
+      0.9630065012310038,
+      1.0
+    ],
+    "all_envs_first_episodes": 1024,
+    "all_envs_successes": 1015,
+    "all_envs_success_rate": 0.9912109375,
+    "all_envs_wilson95": [
+      0.9833809255968994,
+      0.9953692418607666
+    ],
+    "gpu_quiet_check": "quiet_confirmed_utc 2026-11-29T23:10:43Z after_polls 30 (30 consecutive empty polls at 10 s)"
+  },
+  {
+    "trained_on": "isaacsim_physx",
+    "played_on": "newton_mjwarp",
+    "task": "Isaac-Lift-Franka",
+    "played_on_presets": [
+      "presets=newton_mjwarp"
+    ],
+    "physics_cfg": "NewtonCfg",
+    "num_envs": 1024,
+    "seed": 7,
+    "steps_run": 360,
+    "rollout_wall_s": 3.83367280010134,
+    "episodes_counted": 100,
+    "successes": 85,
+    "success_rate": 0.85,
+    "wilson95": [
+      0.7671644033458782,
+      0.9069401475158245
+    ],
+    "all_envs_first_episodes": 1024,
+    "all_envs_successes": 684,
+    "all_envs_success_rate": 0.66796875,
+    "all_envs_wilson95": [
+      0.6385434159590235,
+      0.69613854985155
+    ],
+    "gpu_quiet_check": "quiet_confirmed_utc 2026-11-29T23:16:07Z after_polls 30 (30 consecutive empty polls at 10 s)"
+  },
+  {
+    "trained_on": "isaacsim_physx",
+    "played_on": "ovphysx",
+    "task": "Isaac-Lift-Franka",
+    "played_on_presets": [
+      "presets=ovphysx"
+    ],
+    "physics_cfg": "OvPhysxCfg",
+    "num_envs": 1024,
+    "seed": 7,
+    "steps_run": 360,
+    "rollout_wall_s": 9.113439883105457,
+    "episodes_counted": 100,
+    "successes": 100,
+    "success_rate": 1.0,
+    "wilson95": [
+      0.9630065012310038,
+      1.0
+    ],
+    "all_envs_first_episodes": 1024,
+    "all_envs_successes": 1006,
+    "all_envs_success_rate": 0.982421875,
+    "all_envs_wilson95": [
+      0.9723852455813228,
+      0.9888524934327666
+    ],
+    "gpu_quiet_check": "quiet_confirmed_utc 2026-11-29T23:21:22Z after_polls 30 (30 consecutive empty polls at 10 s)"
+  },
+  {
+    "trained_on": "isaacsim_physx",
+    "played_on": "isaacsim_physx",
+    "task": "Isaac-Lift-Franka",
+    "played_on_presets": [
+      "presets=isaacsim_physx"
+    ],
+    "physics_cfg": "PhysxCfg",
+    "num_envs": 1024,
+    "seed": 7,
+    "steps_run": 360,
+    "rollout_wall_s": 8.219935392960906,
+    "episodes_counted": 100,
+    "successes": 100,
+    "success_rate": 1.0,
+    "wilson95": [
+      0.9630065012310038,
+      1.0
+    ],
+    "all_envs_first_episodes": 1024,
+    "all_envs_successes": 1010,
+    "all_envs_success_rate": 0.986328125,
+    "all_envs_wilson95": [
+      0.9771823272880408,
+      0.9918387132565271
+    ],
+    "gpu_quiet_check": "quiet_confirmed_utc 2026-11-29T23:26:57Z after_polls 30 (30 consecutive empty polls at 10 s)"
+  }
+]
