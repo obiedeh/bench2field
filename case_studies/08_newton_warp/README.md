@@ -14,11 +14,9 @@ Every number below comes from a record under `runs/`, written by
 [summarize.py](summarize.py) from the raw run files. Every error and
 workaround, in the order met, is in [FRICTION_LOG.md](FRICTION_LOG.md).
 
-**Status (2026-11-28):** Part 2, Part 3 and the Part 1 throughput are
-measured. The three full training runs (time to reward) and the transfer
-matrix are running or queued on the rtx-5090-workstation. Projected from
-throughput, the runs take about 2.9, 6.7 and 5.5 hours. Until their records
-are committed, they are marked "pending" below.
+**Status (2026-11-30):** all three parts are measured. The three full
+training runs and the nine transfer evaluations finished on the
+rtx-5090-workstation on 2026-11-29 with no other GPU process present.
 
 ## Setup
 
@@ -64,11 +62,24 @@ percent of the highest per-iteration mean episode reward any of the three
 runs reaches. The table records the iteration and the training wall time at
 which each run first reaches it, and the final reward.
 
-| Backend | Iteration at threshold | Training time at threshold | Final mean reward | Status |
-|---|---|---|---|---|
-| `newton_mjwarp` | pending | pending | pending | running (see below) |
-| `ovphysx` | pending | pending | pending | queued |
-| `isaacsim_physx` | pending | pending | pending | queued |
+| Backend | Iteration at threshold | Training time at threshold | Final / highest mean reward | Final success rate | Full run wall time | VRAM mean / peak GB |
+|---|---|---|---|---|---|---|
+| `newton_mjwarp` | not reached | not reached | 40.2 / 49.2 | 0.901 | 3.17 h | 7.78 / 8.19 |
+| `ovphysx` | 2,489 | 4,718 s (1.31 h) | 86.4 / 92.7 | 0.985 | 8.13 h | 12.22 / 12.27 |
+| `isaacsim_physx` | 2,675 | 3,730 s (1.04 h) | 75.5 / 91.3 | 0.983 | 5.81 h | 12.16 / 12.19 |
+
+The threshold is 74.2 (80 percent of 92.7, the `ovphysx` peak). The rule
+fixed before the runs assumed the mean episode reward means the same thing on
+every backend. It does not: `newton_mjwarp` ends at a 90 percent success rate
+with a highest reward of 49.2, while the two PhysX runs reach 98 percent with
+rewards near 90. The reward terms are shaped by contact and object motion,
+which each engine produces differently, so a shared reward threshold compares
+the engines' reward scales, not how fast each learns the task. "Not reached"
+here is therefore not evidence that Newton learns more slowly. A comparison on
+success rate over training would answer that question, and it was not
+planned or run. What the runs do show: the full 15,000 iterations took 3.17 h
+on Newton against 5.81 h and 8.13 h on PhysX, and Newton's final policy
+succeeds on 90 percent of episodes against 98 percent.
 
 ### Transfer
 
@@ -78,17 +89,39 @@ environments 0 to 99. This choice was fixed before any transfer run and does
 not favour short episodes. Success is the task's `success` reward term's
 sticky flag: the object reached the commanded pose while the gripper was in
 contact. Each rate has a 95 percent Wilson interval, computed by
-[eval_transfer.py](part1_isaaclab/eval_transfer.py). So far the success
-capture has only been checked to run, on a two-iteration checkpoint (0 of 64
-on all three backends). It counts as validated only if each diagonal cell
-(a policy played on the backend it was trained on) is close to that training
-run's own final success rate.
+[eval_transfer.py](part1_isaaclab/eval_transfer.py). The success capture
+counts as validated only if each diagonal cell (a policy played on the
+backend it was trained on) is close to that training run's own final success
+rate. It is: over all 1,024 first episodes the diagonal reads 0.862, 0.991
+and 0.986 against training rates of 0.901, 0.985 and 0.983.
+
+Success over the 100 counted episodes (95 percent Wilson interval):
 
 | Trained on \ played on | `newton_mjwarp` | `ovphysx` | `isaacsim_physx` |
 |---|---|---|---|
-| `newton_mjwarp` | pending | pending | pending |
-| `ovphysx` | pending | pending | pending |
-| `isaacsim_physx` | pending | pending | pending |
+| `newton_mjwarp` | **100/100** (0.96 to 1.00) | 54/100 (0.44 to 0.63) | 57/100 (0.47 to 0.66) |
+| `ovphysx` | 86/100 (0.78 to 0.91) | **100/100** (0.96 to 1.00) | 100/100 (0.96 to 1.00) |
+| `isaacsim_physx` | 85/100 (0.77 to 0.91) | 100/100 (0.96 to 1.00) | **100/100** (0.96 to 1.00) |
+
+Extra, not the planned metric: the first episode of all 1,024 environments.
+
+| Trained on \ played on | `newton_mjwarp` | `ovphysx` | `isaacsim_physx` |
+|---|---|---|---|
+| `newton_mjwarp` | 0.862 | 0.498 | 0.530 |
+| `ovphysx` | 0.555 | 0.991 | 0.991 |
+| `isaacsim_physx` | 0.668 | 0.982 | 0.986 |
+
+What this says:
+
+- The two PhysX backends are interchangeable for this task: a policy trained
+  on either one succeeds on 98 to 100 percent of episodes on the other.
+- Moving between Newton and PhysX costs a lot in both directions. The Newton
+  policy drops to about half its success rate on either PhysX backend. The
+  PhysX policies keep 85 to 86 percent on Newton in the counted 100 episodes,
+  but only 55 to 67 percent over all 1,024, so the counted subset flatters
+  them here; the planned metric is reported as fixed, and both are shown.
+- A policy that must run on both engines needs training on both, or
+  randomization across them; this study did not test either.
 
 ## Part 2: a hand-written Warp kernel against PyTorch
 
@@ -175,8 +208,10 @@ one.
 
 ## Not established
 
-- Part 1 time to reward and the transfer matrix: running or queued at the time
-  of writing. The rows say "pending" until their records are committed.
+- Part 1 time to reward on a common scale: the planned reward threshold is
+  not comparable across backends (see Time to reward), and a success-rate
+  curve over training was not recorded.
+- Part 1 run-to-run spread: one training run per backend, one seed.
 - Part 1 on the jetson-agx-thor: not in the plan (Isaac Sim is not run there).
 - Part 3 with a CUDA graph: the example's graph capture fails on both
   machines (Warp CUDA error 906 in a device-to-host copy during capture), and

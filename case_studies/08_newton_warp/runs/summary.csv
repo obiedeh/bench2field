@@ -8,6 +8,17 @@ part,machine,item,metric,value
 1,rtx-5090-workstation,isaacsim_physx,total_fps_mean,193944.0
 1,rtx-5090-workstation,isaacsim_physx,collection_fps_mean,236238.7
 1,rtx-5090-workstation,isaacsim_physx,vram_peak_gb,11.98
+1,rtx-5090-workstation,ovphysx,time_to_threshold_s,4717.9
+1,rtx-5090-workstation,isaacsim_physx,time_to_threshold_s,3729.9
+1,rtx-5090-workstation,newton_mjwarp->newton_mjwarp,success_rate,1.0
+1,rtx-5090-workstation,newton_mjwarp->ovphysx,success_rate,0.54
+1,rtx-5090-workstation,newton_mjwarp->isaacsim_physx,success_rate,0.57
+1,rtx-5090-workstation,ovphysx->newton_mjwarp,success_rate,0.86
+1,rtx-5090-workstation,ovphysx->ovphysx,success_rate,1.0
+1,rtx-5090-workstation,ovphysx->isaacsim_physx,success_rate,1.0
+1,rtx-5090-workstation,isaacsim_physx->newton_mjwarp,success_rate,0.85
+1,rtx-5090-workstation,isaacsim_physx->ovphysx,success_rate,1.0
+1,rtx-5090-workstation,isaacsim_physx->isaacsim_physx,success_rate,1.0
 2,rtx-5090-workstation,warp@4096,median_ms,0.0115
 2,rtx-5090-workstation,torch_eager@4096,median_ms,0.1943
 2,rtx-5090-workstation,torch_compile_extra@4096,median_ms,0.0294

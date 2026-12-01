@@ -2,14 +2,57 @@
   "rule": "80 percent of the highest per-iteration mean episode reward any of the three runs reaches",
   "runs": {
     "newton_mjwarp": {
-      "status": "not established"
+      "status": "completed",
+      "iterations": 15000,
+      "final_reward": 40.18682861328125,
+      "max_reward": 49.210205078125,
+      "run_duration_s": 11410.386087,
+      "success_rate_final": 0.9007,
+      "vram_gb": {
+        "mean": 7.78,
+        "std": 0.06,
+        "peak": 8.19
+      },
+      "gpu_quiet_check": "quiet_confirmed_utc 2026-11-29T05:21:49Z after_polls 30 (30 consecutive empty polls at 10 s)",
+      "other_gpu_processes_during_run": [],
+      "threshold_iteration": null,
+      "threshold_train_s": null
     },
     "ovphysx": {
-      "status": "not established"
+      "status": "completed",
+      "iterations": 15000,
+      "final_reward": 86.42530059814453,
+      "max_reward": 92.74707794189453,
+      "run_duration_s": 29270.319522,
+      "success_rate_final": 0.9845,
+      "vram_gb": {
+        "mean": 12.22,
+        "std": 0.04,
+        "peak": 12.27
+      },
+      "gpu_quiet_check": "quiet_confirmed_utc 2026-11-29T08:37:05Z after_polls 30 (30 consecutive empty polls at 10 s)",
+      "other_gpu_processes_during_run": [],
+      "threshold_iteration": 2489,
+      "threshold_train_s": 4717.891726732254
     },
     "isaacsim_physx": {
-      "status": "not established"
+      "status": "completed",
+      "iterations": 15000,
+      "final_reward": 75.48147583007812,
+      "max_reward": 91.28019714355469,
+      "run_duration_s": 20908.863753,
+      "success_rate_final": 0.9827,
+      "vram_gb": {
+        "mean": 12.16,
+        "std": 0.04,
+        "peak": 12.19
+      },
+      "gpu_quiet_check": "quiet_confirmed_utc 2026-11-29T16:50:03Z after_polls 30 (30 consecutive empty polls at 10 s)",
+      "other_gpu_processes_during_run": [],
+      "threshold_iteration": 2675,
+      "threshold_train_s": 3729.8714463710785
     }
   },
-  "status": "not established: not all three training runs finished"
+  "best_reward": 92.74707794189453,
+  "threshold": 74.19766235351562
 }
